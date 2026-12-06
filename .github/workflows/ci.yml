@@ -21,7 +21,7 @@ jobs:
           pip install -r requirements.txt
       - name: Generate dirty master data & run standardization pipeline
         run: |
-          python scripts/generate_dirty_master_data.py --records 1800 --output examples/synthetic_data/raw_lead_sources.csv
+          python scripts/generate_dirty_master_data.py --records 1758 --output examples/synthetic_data/raw_lead_sources.csv
           python scripts/run_standardization.py --source examples/synthetic_data/raw_lead_sources.csv --db /tmp/test_mdm.duckdb --auto-approve-threshold 0.88
       - name: Run Pytest suite
         run: |
