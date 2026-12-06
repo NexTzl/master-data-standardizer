@@ -18,7 +18,14 @@ class UnifiedDBConnection:
         self.db_path = db_path
         if HAS_DUCKDB:
             self.backend = "duckdb"
-            self._con = duckdb.connect(db_path)
+            # O DuckDB nomeia o banco pelo nome do arquivo. Um arquivo chamado
+            # mdm.duckdb, governance.duckdb ou curated.duckdb colidiria com os schemas
+            # de mesmo nome ("Ambiguous reference to catalog or schema"). Por isso o
+            # arquivo e anexado com um alias fixo, independente do nome do arquivo.
+            self._con = duckdb.connect()
+            escaped = db_path.replace("'", "''")
+            self._con.execute(f"ATTACH '{escaped}' AS mdm_store")
+            self._con.execute("USE mdm_store")
         else:
             self.backend = "sqlite"
             self._con = sqlite3.connect(db_path)

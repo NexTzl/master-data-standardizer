@@ -15,7 +15,7 @@ class AuditableMigrator:
     def migrate_records(self, records: List[Dict[str, str]], batch_id: str) -> Dict[str, object]:
         now = datetime.utcnow()
         pending_for_queue, auto_resolved, pending_count, unique_raw_variants = [], 0, 0, set()
-        audit_rows, curated_by_id = {}, []
+        audit_rows, curated_by_id = [], {}
 
         for rec in records:
             record_id = rec["record_id"]
@@ -40,7 +40,7 @@ class AuditableMigrator:
                 record_id, entity_name, raw_source, target_code,
                 target_label, res.match_method, res.confidence_score,
                 batch_id, now
-            ))
+            )
 
         if pending_for_queue:
             self.queue.enqueue_pending(pending_for_queue)
