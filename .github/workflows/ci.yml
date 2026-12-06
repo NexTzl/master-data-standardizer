@@ -25,4 +25,4 @@ jobs:
           python scripts/run_standardization.py --source examples/synthetic_data/raw_lead_sources.csv --db /tmp/test_mdm.duckdb --auto-approve-threshold 0.88
       - name: Run Pytest suite
         run: |
-          pytest -v --tb=short
+          python -m pytest -v --tb=short
