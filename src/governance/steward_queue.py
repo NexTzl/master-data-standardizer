@@ -1,12 +1,10 @@
-from datetime import datetime
+﻿from datetime import datetime
 from typing import Dict, List
 from src.utils.db import UnifiedDBConnection
 from src.matching.resolver import ResolutionResult
 
 
 class StewardGovernanceQueue:
-    """Routes low-confidence variants for Data Steward review and promotes approved mappings."""
-
     def __init__(self, con: UnifiedDBConnection):
         self.con = con
 
@@ -26,14 +24,13 @@ class StewardGovernanceQueue:
 
         for item in grouped.values():
             existing = self.con.execute(
-                "SELECT occurrence_count, status FROM governance.steward_review_queue WHERE normalized_variant = ?",
+                "SELECT occurrence_count FROM governance.steward_review_queue WHERE normalized_variant = ?",
                 [item["normalized_variant"]],
             ).fetchone()
             if existing:
-                new_count = int(existing[0]) + item["count"]
                 self.con.execute(
                     "UPDATE governance.steward_review_queue SET occurrence_count = ? WHERE normalized_variant = ?",
-                    [new_count, item["normalized_variant"]],
+                    [int(existing[0]) + item["count"], item["normalized_variant"]],
                 )
             else:
                 self.con.execute(
@@ -64,8 +61,12 @@ class StewardGovernanceQueue:
             [approved_code, steward_name, now, normalized_variant],
         )
         self.con.execute(
+            "DELETE FROM mdm.alias_dictionary WHERE normalized_variant = ?",
+            [normalized_variant],
+        )
+        self.con.execute(
             """
-            INSERT OR REPLACE INTO mdm.alias_dictionary (normalized_variant, canonical_code, source_rule, created_at)
+            INSERT INTO mdm.alias_dictionary (normalized_variant, canonical_code, source_rule, created_at)
             VALUES (?, ?, ?, ?)
             """,
             [normalized_variant, approved_code, f"STEWARD:{steward_name}", now],
