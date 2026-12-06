@@ -15,7 +15,7 @@ class AuditableMigrator:
     def migrate_records(self, records: List[Dict[str, str]], batch_id: str) -> Dict[str, object]:
         now = datetime.utcnow()
         pending_for_queue, auto_resolved, pending_count, unique_raw_variants = [], 0, 0, set()
-        audit_rows, curated_rows = [], []
+        audit_rows, curated_by_id = {}, []
 
         for rec in records:
             record_id = rec["record_id"]
@@ -36,7 +36,7 @@ class AuditableMigrator:
                 res.normalized_value, target_code, target_label,
                 res.match_method, res.confidence_score
             ))
-            curated_rows.append((
+            curated_by_id[record_id] = (
                 record_id, entity_name, raw_source, target_code,
                 target_label, res.match_method, res.confidence_score,
                 batch_id, now
@@ -57,6 +57,7 @@ class AuditableMigrator:
                 audit_rows,
             )
 
+        curated_rows = list(curated_by_id.values())
         if curated_rows:
             for row in curated_rows:
                 self.con.execute("DELETE FROM curated.standardized_records WHERE record_id = ?", [row[0]])
@@ -88,3 +89,4 @@ class AuditableMigrator:
         self.con.execute("DELETE FROM curated.standardized_records WHERE last_batch_id = ?", [batch_id])
         self.con.execute("DELETE FROM governance.migration_audit_log WHERE batch_id = ?", [batch_id])
         return int(deleted)
+
