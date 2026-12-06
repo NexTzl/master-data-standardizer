@@ -1,0 +1,1759 @@
+record_id,entity_name,raw_lead_source
+REC-00001,Opportunity #1,ZAP
+REC-00002,Opportunity #2,zap imoveis
+REC-00003,Opportunity #3,Portal ZAP
+REC-00004,Opportunity #4,ZAP_IMOVEIS
+REC-00005,Opportunity #5,www.zapimoveis.com.br
+REC-00006,Opportunity #6,Zap Leads
+REC-00007,Opportunity #7,ZAP-Imóveis
+REC-00008,Opportunity #8,Portal Zap Imóveis
+REC-00009,Opportunity #9,zapimoveis
+REC-00010,Opportunity #10,ZAP IMÓVEIS SC
+REC-00011,Opportunity #11,Lead ZAP
+REC-00012,Opportunity #12,ZAP (Portal)
+REC-00013,Opportunity #13,zap.com.br
+REC-00014,Opportunity #14,VivaReal
+REC-00015,Opportunity #15,viva real
+REC-00016,Opportunity #16,Portal Viva Real
+REC-00017,Opportunity #17,VIVAREAL_LEADS
+REC-00018,Opportunity #18,Viva-Real
+REC-00019,Opportunity #19,vivareal.com.br
+REC-00020,Opportunity #20,Lead VivaReal
+REC-00021,Opportunity #21,Portal VivaReal
+REC-00022,Opportunity #22,VIVA REAL IMOVEIS
+REC-00023,Opportunity #23,Viva Real SC
+REC-00024,Opportunity #24,OLX
+REC-00025,Opportunity #25,olx imoveis
+REC-00026,Opportunity #26,Portal OLX
+REC-00027,Opportunity #27,OLX_BR
+REC-00028,Opportunity #28,olx.com.br
+REC-00029,Opportunity #29,OLX Imóveis
+REC-00030,Opportunity #30,Lead OLX
+REC-00031,Opportunity #31,OLX-SC
+REC-00032,Opportunity #32,Imovelweb
+REC-00033,Opportunity #33,Imóvel Web
+REC-00034,Opportunity #34,IMOVELWEB
+REC-00035,Opportunity #35,Portal Imovelweb
+REC-00036,Opportunity #36,imovelweb.com.br
+REC-00037,Opportunity #37,Imovel Web SC
+REC-00038,Opportunity #38,Facebook
+REC-00039,Opportunity #39,Instagram
+REC-00040,Opportunity #40,Meta Ads
+REC-00041,Opportunity #41,Face Ads
+REC-00042,Opportunity #42,Insta
+REC-00043,Opportunity #43,FB_ADS
+REC-00044,Opportunity #44,IG_ADS
+REC-00045,Opportunity #45,Instagram Stories
+REC-00046,Opportunity #46,Facebook Lead Ads
+REC-00047,Opportunity #47,Meta_Leads
+REC-00048,Opportunity #48,Campanha Instagram
+REC-00049,Opportunity #49,Campanha Facebook
+REC-00050,Opportunity #50,Insta Direct
+REC-00051,Opportunity #51,Face
+REC-00052,Opportunity #52,Google
+REC-00053,Opportunity #53,Google Ads
+REC-00054,Opportunity #54,AdWords
+REC-00055,Opportunity #55,Google Search
+REC-00056,Opportunity #56,GOOGLE_CPC
+REC-00057,Opportunity #57,Pesquisa Google
+REC-00058,Opportunity #58,Google Adwords
+REC-00059,Opportunity #59,Google_Leads
+REC-00060,Opportunity #60,Campanha Google
+REC-00061,Opportunity #61,Google Busca
+REC-00062,Opportunity #62,Site
+REC-00063,Opportunity #63,Site Orgânico
+REC-00064,Opportunity #64,Website
+REC-00065,Opportunity #65,Site Institucional
+REC-00066,Opportunity #66,SITE_ORGANICO
+REC-00067,Opportunity #67,Acesso Direto Site
+REC-00068,Opportunity #68,Organico Site
+REC-00069,Opportunity #69,WhatsApp
+REC-00070,Opportunity #70,Whats
+REC-00071,Opportunity #71,WPP
+REC-00072,Opportunity #72,WhatsApp Direto
+REC-00073,Opportunity #73,Contato WhatsApp
+REC-00074,Opportunity #74,Zap Direto Comercial
+REC-00075,Opportunity #75,Wpp Loja
+REC-00076,Opportunity #76,Indicação
+REC-00077,Opportunity #77,Indicacao
+REC-00078,Opportunity #78,Carteira
+REC-00079,Opportunity #79,Indicação Cliente
+REC-00080,Opportunity #80,Indicação Corretor
+REC-00081,Opportunity #81,Relacionamento
+REC-00082,Opportunity #82,Parceiro
+REC-00083,Opportunity #83,Placa
+REC-00084,Opportunity #84,Plantão
+REC-00085,Opportunity #85,Plantao de Vendas
+REC-00086,Opportunity #86,Placa no Imóvel
+REC-00087,Opportunity #87,Stand
+REC-00088,Opportunity #88,Visita Espontânea
+REC-00089,Opportunity #89,Feirão Caixa 2026
+REC-00090,Opportunity #90,Evento Construtora
+REC-00091,Opportunity #91,Panfleto Centro
+REC-00092,Opportunity #92,Outdoor SC-401
+REC-00093,Opportunity #93,Rádio CBN
+REC-00094,Opportunity #94,TikTok Imóveis
+REC-00095,Opportunity #95,LinkedIn Orgânico
+REC-00096,Opportunity #96,YouTube Tour Virtual
+REC-00097,Opportunity #97,CRM Antigo Import
+REC-00098,Opportunity #98,Base Fria
+REC-00099,Opportunity #99,viva real - Floripa
+REC-00100,Opportunity #100,imovelweb.com.br (2025)
+REC-00101,Opportunity #101,OLX Imóveis (2025)
+REC-00102,Opportunity #102,VivaReal / Comercial
+REC-00103,Opportunity #103,ZAP (Portal) - Locação
+REC-00104,Opportunity #104,Google Search - Floripa
+REC-00105,Opportunity #105,ZAP_IMOVEIS - Floripa
+REC-00106,Opportunity #106,olx.com.br (2025)
+REC-00107,Opportunity #107,Site Institucional - Locação
+REC-00108,Opportunity #108,ZAP_IMOVEIS - Locação
+REC-00109,Opportunity #109,Portal OLX / Comercial
+REC-00110,Opportunity #110,AdWords (2025)
+REC-00111,Opportunity #111,Google Adwords - Locação
+REC-00112,Opportunity #112,imovelweb.com.br *
+REC-00113,Opportunity #113,ZAP *
+REC-00114,Opportunity #114,Portal VivaReal / Comercial
+REC-00115,Opportunity #115,Google Search (2026)
+REC-00116,Opportunity #116,olx.com.br *
+REC-00117,Opportunity #117,IG_ADS - Floripa
+REC-00118,Opportunity #118,ZAP (Portal) - Vendas
+REC-00119,Opportunity #119,zap.com.br (2026)
+REC-00120,Opportunity #120,Instagram Stories - Locação
+REC-00121,Opportunity #121,IMOVELWEB *
+REC-00122,Opportunity #122,Zap Leads / Comercial
+REC-00123,Opportunity #123,Google_Leads - Locação
+REC-00124,Opportunity #124,Portal Viva Real - Vendas
+REC-00125,Opportunity #125,Lead ZAP - Locação
+REC-00126,Opportunity #126,Facebook *
+REC-00127,Opportunity #127,Meta_Leads - Locação
+REC-00128,Opportunity #128,olx imoveis / Comercial
+REC-00129,Opportunity #129,zapimoveis - Floripa
+REC-00130,Opportunity #130,Lead OLX *
+REC-00131,Opportunity #131,Facebook - Floripa
+REC-00132,Opportunity #132,zap.com.br - Vendas
+REC-00133,Opportunity #133,imovelweb.com.br - Vendas
+REC-00134,Opportunity #134,Meta_Leads (2025)
+REC-00135,Opportunity #135,Campanha Instagram (2026)
+REC-00136,Opportunity #136,OLX_BR / Comercial
+REC-00137,Opportunity #137,Portal Imovelweb / Comercial
+REC-00138,Opportunity #138,ZAP IMÓVEIS SC - Locação
+REC-00139,Opportunity #139,VIVA REAL IMOVEIS - Locação
+REC-00140,Opportunity #140,Imovelweb (2025)
+REC-00141,Opportunity #141,Campanha Google - Vendas
+REC-00142,Opportunity #142,OLX Imóveis / Comercial
+REC-00143,Opportunity #143,Insta *
+REC-00144,Opportunity #144,Portal Zap Imóveis (2025)
+REC-00145,Opportunity #145,www.zapimoveis.com.br *
+REC-00146,Opportunity #146,Face Ads - Vendas
+REC-00147,Opportunity #147,Portal Imovelweb - Floripa
+REC-00148,Opportunity #148,olx.com.br - Locação
+REC-00149,Opportunity #149,Face Ads (2025)
+REC-00150,Opportunity #150,Website - Vendas
+REC-00151,Opportunity #151,Google_Leads (2025)
+REC-00152,Opportunity #152,IMOVELWEB (2025)
+REC-00153,Opportunity #153,Imovelweb / Comercial
+REC-00154,Opportunity #154,IMOVELWEB / Comercial
+REC-00155,Opportunity #155,Google Search - Locação
+REC-00156,Opportunity #156,Google (2026)
+REC-00157,Opportunity #157,Website - Floripa
+REC-00158,Opportunity #158,ZAP-Imóveis *
+REC-00159,Opportunity #159,viva real (2025)
+REC-00160,Opportunity #160,Portal VivaReal *
+REC-00161,Opportunity #161,zapimoveis - Vendas
+REC-00162,Opportunity #162,Campanha Facebook - Locação
+REC-00163,Opportunity #163,Campanha Google - Locação
+REC-00164,Opportunity #164,Imóvel Web - Locação
+REC-00165,Opportunity #165,zap imoveis / Comercial
+REC-00166,Opportunity #166,viva real / Comercial
+REC-00167,Opportunity #167,Portal Imovelweb *
+REC-00168,Opportunity #168,Facebook - Vendas
+REC-00169,Opportunity #169,Portal VivaReal - Vendas
+REC-00170,Opportunity #170,ZAP / Comercial
+REC-00171,Opportunity #171,IMOVELWEB - Locação
+REC-00172,Opportunity #172,Viva Real SC - Locação
+REC-00173,Opportunity #173,VivaReal *
+REC-00174,Opportunity #174,Instagram *
+REC-00175,Opportunity #175,Portal OLX (2025)
+REC-00176,Opportunity #176,Campanha Instagram *
+REC-00177,Opportunity #177,Portal VivaReal - Locação
+REC-00178,Opportunity #178,ZAP - Locação
+REC-00179,Opportunity #179,Insta - Vendas
+REC-00180,Opportunity #180,Portal ZAP - Floripa
+REC-00181,Opportunity #181,Meta_Leads *
+REC-00182,Opportunity #182,Meta Ads (2025)
+REC-00183,Opportunity #183,Lead ZAP - Floripa
+REC-00184,Opportunity #184,Site Orgânico *
+REC-00185,Opportunity #185,zapimoveis *
+REC-00186,Opportunity #186,VIVAREAL_LEADS (2025)
+REC-00187,Opportunity #187,Google Busca - Locação
+REC-00188,Opportunity #188,VIVA REAL IMOVEIS (2026)
+REC-00189,Opportunity #189,Google Search (2025)
+REC-00190,Opportunity #190,Meta Ads - Vendas
+REC-00191,Opportunity #191,Campanha Instagram - Vendas
+REC-00192,Opportunity #192,Google Adwords - Floripa
+REC-00193,Opportunity #193,zapimoveis (2026)
+REC-00194,Opportunity #194,Portal ZAP - Locação
+REC-00195,Opportunity #195,Lead OLX - Locação
+REC-00196,Opportunity #196,OLX Imóveis - Floripa
+REC-00197,Opportunity #197,ZAP IMÓVEIS SC / Comercial
+REC-00198,Opportunity #198,FB_ADS - Floripa
+REC-00199,Opportunity #199,OLX-SC (2026)
+REC-00200,Opportunity #200,Site Orgânico (2025)
+REC-00201,Opportunity #201,VIVAREAL_LEADS / Comercial
+REC-00202,Opportunity #202,Google Busca (2025)
+REC-00203,Opportunity #203,Google Busca *
+REC-00204,Opportunity #204,Google Ads (2025)
+REC-00205,Opportunity #205,zap.com.br - Floripa
+REC-00206,Opportunity #206,GOOGLE_CPC (2026)
+REC-00207,Opportunity #207,Google Search - Vendas
+REC-00208,Opportunity #208,Campanha Google *
+REC-00209,Opportunity #209,ZAP-Imóveis / Comercial
+REC-00210,Opportunity #210,Google / Comercial
+REC-00211,Opportunity #211,IG_ADS *
+REC-00212,Opportunity #212,VivaReal (2025)
+REC-00213,Opportunity #213,olx imoveis (2025)
+REC-00214,Opportunity #214,Google Adwords (2025)
+REC-00215,Opportunity #215,Imovelweb *
+REC-00216,Opportunity #216,ZAP IMÓVEIS SC - Vendas
+REC-00217,Opportunity #217,zap imoveis - Floripa
+REC-00218,Opportunity #218,OLX-SC (2025)
+REC-00219,Opportunity #219,Google Ads - Vendas
+REC-00220,Opportunity #220,Site (2025)
+REC-00221,Opportunity #221,Google - Floripa
+REC-00222,Opportunity #222,VIVA REAL IMOVEIS - Vendas
+REC-00223,Opportunity #223,ZAP - Vendas
+REC-00224,Opportunity #224,Google_Leads (2026)
+REC-00225,Opportunity #225,Google Search / Comercial
+REC-00226,Opportunity #226,olx imoveis (2026)
+REC-00227,Opportunity #227,olx.com.br - Floripa
+REC-00228,Opportunity #228,Portal Zap Imóveis / Comercial
+REC-00229,Opportunity #229,Face Ads - Floripa
+REC-00230,Opportunity #230,ZAP-Imóveis - Locação
+REC-00231,Opportunity #231,Site - Locação
+REC-00232,Opportunity #232,Portal VivaReal - Floripa
+REC-00233,Opportunity #233,Lead ZAP *
+REC-00234,Opportunity #234,OLX - Floripa
+REC-00235,Opportunity #235,zapimoveis / Comercial
+REC-00236,Opportunity #236,OLX-SC - Vendas
+REC-00237,Opportunity #237,Portal Viva Real - Locação
+REC-00238,Opportunity #238,Imovelweb - Locação
+REC-00239,Opportunity #239,Imóvel Web - Locação
+REC-00240,Opportunity #240,OLX Imóveis
+REC-00241,Opportunity #241,ZAP-Imóveis
+REC-00242,Opportunity #242,Meta Ads - Vendas
+REC-00243,Opportunity #243,WPP
+REC-00244,Opportunity #244,Site Orgânico
+REC-00245,Opportunity #245,Google Adwords
+REC-00246,Opportunity #246,imovelweb.com.br
+REC-00247,Opportunity #247,Google Search (2025)
+REC-00248,Opportunity #248,OLX_BR
+REC-00249,Opportunity #249,Instagram *
+REC-00250,Opportunity #250,Meta Ads - Vendas
+REC-00251,Opportunity #251,Face Ads - Floripa
+REC-00252,Opportunity #252,Imovelweb (2025)
+REC-00253,Opportunity #253,Viva Real SC
+REC-00254,Opportunity #254,IMOVELWEB (2025)
+REC-00255,Opportunity #255,Portal OLX / Comercial
+REC-00256,Opportunity #256,zapimoveis
+REC-00257,Opportunity #257,Portal Zap Imóveis
+REC-00258,Opportunity #258,OLX
+REC-00259,Opportunity #259,GOOGLE_CPC
+REC-00260,Opportunity #260,Campanha Google
+REC-00261,Opportunity #261,Lead OLX *
+REC-00262,Opportunity #262,Google Search - Locação
+REC-00263,Opportunity #263,ZAP-Imóveis
+REC-00264,Opportunity #264,Portal Zap Imóveis (2025)
+REC-00265,Opportunity #265,Face
+REC-00266,Opportunity #266,Site Orgânico *
+REC-00267,Opportunity #267,Portal Imovelweb *
+REC-00268,Opportunity #268,Portal ZAP - Floripa
+REC-00269,Opportunity #269,Imovelweb (2025)
+REC-00270,Opportunity #270,ZAP_IMOVEIS - Locação
+REC-00271,Opportunity #271,Pesquisa Google
+REC-00272,Opportunity #272,Google Search (2026)
+REC-00273,Opportunity #273,Google_Leads (2025)
+REC-00274,Opportunity #274,WhatsApp Direto
+REC-00275,Opportunity #275,Campanha Google *
+REC-00276,Opportunity #276,ZAP - Vendas
+REC-00277,Opportunity #277,zap imoveis
+REC-00278,Opportunity #278,Lead OLX - Locação
+REC-00279,Opportunity #279,Google Search - Vendas
+REC-00280,Opportunity #280,Face Ads
+REC-00281,Opportunity #281,Insta - Vendas
+REC-00282,Opportunity #282,Portal OLX / Comercial
+REC-00283,Opportunity #283,Visita Espontânea
+REC-00284,Opportunity #284,WhatsApp Direto
+REC-00285,Opportunity #285,Meta Ads
+REC-00286,Opportunity #286,GOOGLE_CPC
+REC-00287,Opportunity #287,OLX Imóveis - Floripa
+REC-00288,Opportunity #288,Stand
+REC-00289,Opportunity #289,OLX_BR
+REC-00290,Opportunity #290,OLX
+REC-00291,Opportunity #291,Base Fria
+REC-00292,Opportunity #292,olx imoveis
+REC-00293,Opportunity #293,Outdoor SC-401
+REC-00294,Opportunity #294,zap imoveis - Floripa
+REC-00295,Opportunity #295,Feirão Caixa 2026
+REC-00296,Opportunity #296,Google Search - Locação
+REC-00297,Opportunity #297,Organico Site
+REC-00298,Opportunity #298,Google Search - Vendas
+REC-00299,Opportunity #299,ZAP (Portal)
+REC-00300,Opportunity #300,Google Busca - Locação
+REC-00301,Opportunity #301,ZAP (Portal) - Vendas
+REC-00302,Opportunity #302,ZAP IMÓVEIS SC - Locação
+REC-00303,Opportunity #303,Imovelweb
+REC-00304,Opportunity #304,Portal Viva Real - Locação
+REC-00305,Opportunity #305,CRM Antigo Import
+REC-00306,Opportunity #306,Portal VivaReal
+REC-00307,Opportunity #307,OLX Imóveis / Comercial
+REC-00308,Opportunity #308,Indicação
+REC-00309,Opportunity #309,olx imoveis (2025)
+REC-00310,Opportunity #310,zapimoveis - Vendas
+REC-00311,Opportunity #311,viva real (2025)
+REC-00312,Opportunity #312,olx.com.br - Floripa
+REC-00313,Opportunity #313,Google - Floripa
+REC-00314,Opportunity #314,Rádio CBN
+REC-00315,Opportunity #315,olx.com.br - Locação
+REC-00316,Opportunity #316,Insta Direct
+REC-00317,Opportunity #317,Meta_Leads *
+REC-00318,Opportunity #318,Viva-Real
+REC-00319,Opportunity #319,ZAP (Portal)
+REC-00320,Opportunity #320,ZAP / Comercial
+REC-00321,Opportunity #321,Google_Leads
+REC-00322,Opportunity #322,FB_ADS - Floripa
+REC-00323,Opportunity #323,Wpp Loja
+REC-00324,Opportunity #324,Portal VivaReal
+REC-00325,Opportunity #325,Google Ads - Vendas
+REC-00326,Opportunity #326,Campanha Google
+REC-00327,Opportunity #327,VIVA REAL IMOVEIS - Vendas
+REC-00328,Opportunity #328,Portal OLX
+REC-00329,Opportunity #329,Base Fria
+REC-00330,Opportunity #330,WhatsApp Direto
+REC-00331,Opportunity #331,IG_ADS - Floripa
+REC-00332,Opportunity #332,Campanha Google - Locação
+REC-00333,Opportunity #333,Google Adwords (2025)
+REC-00334,Opportunity #334,TikTok Imóveis
+REC-00335,Opportunity #335,Insta
+REC-00336,Opportunity #336,LinkedIn Orgânico
+REC-00337,Opportunity #337,Panfleto Centro
+REC-00338,Opportunity #338,AdWords
+REC-00339,Opportunity #339,Viva Real SC - Locação
+REC-00340,Opportunity #340,WhatsApp
+REC-00341,Opportunity #341,Portal ZAP - Floripa
+REC-00342,Opportunity #342,Portal OLX (2025)
+REC-00343,Opportunity #343,viva real / Comercial
+REC-00344,Opportunity #344,vivareal.com.br
+REC-00345,Opportunity #345,Google (2026)
+REC-00346,Opportunity #346,Campanha Google - Locação
+REC-00347,Opportunity #347,IG_ADS
+REC-00348,Opportunity #348,Portal Imovelweb / Comercial
+REC-00349,Opportunity #349,Google Busca - Locação
+REC-00350,Opportunity #350,Site Orgânico
+REC-00351,Opportunity #351,Insta
+REC-00352,Opportunity #352,zap.com.br (2026)
+REC-00353,Opportunity #353,Base Fria
+REC-00354,Opportunity #354,Whats
+REC-00355,Opportunity #355,Portal Viva Real - Locação
+REC-00356,Opportunity #356,Imóvel Web - Locação
+REC-00357,Opportunity #357,Portal VivaReal - Locação
+REC-00358,Opportunity #358,Insta *
+REC-00359,Opportunity #359,Pesquisa Google
+REC-00360,Opportunity #360,Campanha Instagram *
+REC-00361,Opportunity #361,Plantão
+REC-00362,Opportunity #362,ZAP IMÓVEIS SC - Vendas
+REC-00363,Opportunity #363,ZAP IMÓVEIS SC / Comercial
+REC-00364,Opportunity #364,OLX-SC (2026)
+REC-00365,Opportunity #365,viva real
+REC-00366,Opportunity #366,Google_Leads
+REC-00367,Opportunity #367,IG_ADS *
+REC-00368,Opportunity #368,zapimoveis
+REC-00369,Opportunity #369,Google Search - Vendas
+REC-00370,Opportunity #370,Relacionamento
+REC-00371,Opportunity #371,ZAP (Portal) - Locação
+REC-00372,Opportunity #372,WhatsApp
+REC-00373,Opportunity #373,VIVAREAL_LEADS
+REC-00374,Opportunity #374,Google Search
+REC-00375,Opportunity #375,OLX - Floripa
+REC-00376,Opportunity #376,Face Ads - Vendas
+REC-00377,Opportunity #377,Google Search / Comercial
+REC-00378,Opportunity #378,Site Orgânico *
+REC-00379,Opportunity #379,Relacionamento
+REC-00380,Opportunity #380,Google Search
+REC-00381,Opportunity #381,Facebook - Vendas
+REC-00382,Opportunity #382,olx imoveis / Comercial
+REC-00383,Opportunity #383,VivaReal / Comercial
+REC-00384,Opportunity #384,olx.com.br - Floripa
+REC-00385,Opportunity #385,zapimoveis / Comercial
+REC-00386,Opportunity #386,zap imoveis / Comercial
+REC-00387,Opportunity #387,ZAP (Portal) - Vendas
+REC-00388,Opportunity #388,Imovel Web SC
+REC-00389,Opportunity #389,Organico Site
+REC-00390,Opportunity #390,imovelweb.com.br
+REC-00391,Opportunity #391,Website
+REC-00392,Opportunity #392,Campanha Instagram - Vendas
+REC-00393,Opportunity #393,Portal Zap Imóveis (2025)
+REC-00394,Opportunity #394,ZAP IMÓVEIS SC - Locação
+REC-00395,Opportunity #395,Organico Site
+REC-00396,Opportunity #396,Google Adwords - Floripa
+REC-00397,Opportunity #397,Website - Vendas
+REC-00398,Opportunity #398,AdWords (2025)
+REC-00399,Opportunity #399,ZAP-Imóveis - Locação
+REC-00400,Opportunity #400,Website - Vendas
+REC-00401,Opportunity #401,ZAP (Portal) - Locação
+REC-00402,Opportunity #402,Rádio CBN
+REC-00403,Opportunity #403,Pesquisa Google
+REC-00404,Opportunity #404,imovelweb.com.br
+REC-00405,Opportunity #405,Facebook - Floripa
+REC-00406,Opportunity #406,Meta_Leads - Locação
+REC-00407,Opportunity #407,OLX
+REC-00408,Opportunity #408,Portal ZAP - Locação
+REC-00409,Opportunity #409,zap.com.br
+REC-00410,Opportunity #410,Google - Floripa
+REC-00411,Opportunity #411,OLX Imóveis
+REC-00412,Opportunity #412,Meta Ads
+REC-00413,Opportunity #413,zapimoveis - Vendas
+REC-00414,Opportunity #414,Face Ads
+REC-00415,Opportunity #415,Google Busca *
+REC-00416,Opportunity #416,Portal OLX (2025)
+REC-00417,Opportunity #417,Portal OLX / Comercial
+REC-00418,Opportunity #418,Imovelweb / Comercial
+REC-00419,Opportunity #419,VIVAREAL_LEADS
+REC-00420,Opportunity #420,viva real - Floripa
+REC-00421,Opportunity #421,Base Fria
+REC-00422,Opportunity #422,Imovelweb / Comercial
+REC-00423,Opportunity #423,Instagram Stories - Locação
+REC-00424,Opportunity #424,OLX_BR / Comercial
+REC-00425,Opportunity #425,Site Institucional
+REC-00426,Opportunity #426,OLX Imóveis / Comercial
+REC-00427,Opportunity #427,Google - Floripa
+REC-00428,Opportunity #428,Portal ZAP
+REC-00429,Opportunity #429,Portal OLX (2025)
+REC-00430,Opportunity #430,zapimoveis *
+REC-00431,Opportunity #431,Lead OLX
+REC-00432,Opportunity #432,Portal OLX (2025)
+REC-00433,Opportunity #433,olx.com.br - Floripa
+REC-00434,Opportunity #434,ZAP IMÓVEIS SC - Locação
+REC-00435,Opportunity #435,zapimoveis (2026)
+REC-00436,Opportunity #436,WhatsApp
+REC-00437,Opportunity #437,ZAP IMÓVEIS SC / Comercial
+REC-00438,Opportunity #438,zap imoveis / Comercial
+REC-00439,Opportunity #439,Visita Espontânea
+REC-00440,Opportunity #440,OLX Imóveis
+REC-00441,Opportunity #441,Indicação
+REC-00442,Opportunity #442,imovelweb.com.br *
+REC-00443,Opportunity #443,Face Ads
+REC-00444,Opportunity #444,IG_ADS - Floripa
+REC-00445,Opportunity #445,ZAP
+REC-00446,Opportunity #446,zapimoveis *
+REC-00447,Opportunity #447,Google Search / Comercial
+REC-00448,Opportunity #448,zapimoveis *
+REC-00449,Opportunity #449,Organico Site
+REC-00450,Opportunity #450,zapimoveis - Floripa
+REC-00451,Opportunity #451,OLX Imóveis - Floripa
+REC-00452,Opportunity #452,Facebook Lead Ads
+REC-00453,Opportunity #453,Lead OLX *
+REC-00454,Opportunity #454,OLX - Floripa
+REC-00455,Opportunity #455,olx.com.br
+REC-00456,Opportunity #456,ZAP - Vendas
+REC-00457,Opportunity #457,zapimoveis - Vendas
+REC-00458,Opportunity #458,Indicacao
+REC-00459,Opportunity #459,ZAP IMÓVEIS SC - Vendas
+REC-00460,Opportunity #460,Imóvel Web - Locação
+REC-00461,Opportunity #461,Lead OLX *
+REC-00462,Opportunity #462,Google (2026)
+REC-00463,Opportunity #463,Face
+REC-00464,Opportunity #464,Meta Ads
+REC-00465,Opportunity #465,YouTube Tour Virtual
+REC-00466,Opportunity #466,OLX Imóveis - Floripa
+REC-00467,Opportunity #467,Insta
+REC-00468,Opportunity #468,VIVA REAL IMOVEIS - Locação
+REC-00469,Opportunity #469,Site Orgânico (2025)
+REC-00470,Opportunity #470,Portal Viva Real - Locação
+REC-00471,Opportunity #471,OLX_BR / Comercial
+REC-00472,Opportunity #472,OLX-SC - Vendas
+REC-00473,Opportunity #473,ZAP
+REC-00474,Opportunity #474,IMOVELWEB / Comercial
+REC-00475,Opportunity #475,Placa
+REC-00476,Opportunity #476,Facebook *
+REC-00477,Opportunity #477,www.zapimoveis.com.br
+REC-00478,Opportunity #478,OLX Imóveis
+REC-00479,Opportunity #479,Imovelweb - Locação
+REC-00480,Opportunity #480,Rádio CBN
+REC-00481,Opportunity #481,Google Search / Comercial
+REC-00482,Opportunity #482,olx imoveis (2025)
+REC-00483,Opportunity #483,Google Search - Vendas
+REC-00484,Opportunity #484,Indicação Cliente
+REC-00485,Opportunity #485,Site
+REC-00486,Opportunity #486,viva real
+REC-00487,Opportunity #487,Site
+REC-00488,Opportunity #488,Google Search / Comercial
+REC-00489,Opportunity #489,Face Ads - Vendas
+REC-00490,Opportunity #490,Portal VivaReal
+REC-00491,Opportunity #491,VIVA REAL IMOVEIS
+REC-00492,Opportunity #492,VIVA REAL IMOVEIS (2026)
+REC-00493,Opportunity #493,Lead ZAP - Locação
+REC-00494,Opportunity #494,ZAP-Imóveis / Comercial
+REC-00495,Opportunity #495,Viva-Real
+REC-00496,Opportunity #496,Lead OLX - Locação
+REC-00497,Opportunity #497,Portal Imovelweb / Comercial
+REC-00498,Opportunity #498,ZAP IMÓVEIS SC / Comercial
+REC-00499,Opportunity #499,Imóvel Web
+REC-00500,Opportunity #500,Imóvel Web
+REC-00501,Opportunity #501,Portal VivaReal - Vendas
+REC-00502,Opportunity #502,Zap Leads / Comercial
+REC-00503,Opportunity #503,Campanha Google - Vendas
+REC-00504,Opportunity #504,FB_ADS
+REC-00505,Opportunity #505,Organico Site
+REC-00506,Opportunity #506,OLX_BR / Comercial
+REC-00507,Opportunity #507,Google_Leads (2026)
+REC-00508,Opportunity #508,Google (2026)
+REC-00509,Opportunity #509,Portal OLX / Comercial
+REC-00510,Opportunity #510,Google Search
+REC-00511,Opportunity #511,Imovelweb - Locação
+REC-00512,Opportunity #512,VIVA REAL IMOVEIS - Locação
+REC-00513,Opportunity #513,Portal ZAP - Locação
+REC-00514,Opportunity #514,Google Busca - Locação
+REC-00515,Opportunity #515,Portal VivaReal - Locação
+REC-00516,Opportunity #516,Google
+REC-00517,Opportunity #517,Lead ZAP - Floripa
+REC-00518,Opportunity #518,Indicação Corretor
+REC-00519,Opportunity #519,ZAP (Portal) - Locação
+REC-00520,Opportunity #520,Viva Real SC - Locação
+REC-00521,Opportunity #521,Portal Imovelweb *
+REC-00522,Opportunity #522,YouTube Tour Virtual
+REC-00523,Opportunity #523,ZAP *
+REC-00524,Opportunity #524,Site - Locação
+REC-00525,Opportunity #525,imovelweb.com.br - Vendas
+REC-00526,Opportunity #526,olx.com.br *
+REC-00527,Opportunity #527,OLX-SC
+REC-00528,Opportunity #528,Website
+REC-00529,Opportunity #529,Google Adwords
+REC-00530,Opportunity #530,VIVAREAL_LEADS
+REC-00531,Opportunity #531,Stand
+REC-00532,Opportunity #532,Zap Leads
+REC-00533,Opportunity #533,Google_Leads (2025)
+REC-00534,Opportunity #534,OLX Imóveis / Comercial
+REC-00535,Opportunity #535,Google_Leads
+REC-00536,Opportunity #536,Google_Leads (2025)
+REC-00537,Opportunity #537,Pesquisa Google
+REC-00538,Opportunity #538,zap imoveis
+REC-00539,Opportunity #539,vivareal.com.br
+REC-00540,Opportunity #540,Meta Ads (2025)
+REC-00541,Opportunity #541,Campanha Facebook - Locação
+REC-00542,Opportunity #542,Portal Viva Real
+REC-00543,Opportunity #543,Google_Leads
+REC-00544,Opportunity #544,Viva-Real
+REC-00545,Opportunity #545,Portal VivaReal - Floripa
+REC-00546,Opportunity #546,zapimoveis
+REC-00547,Opportunity #547,Google - Floripa
+REC-00548,Opportunity #548,Plantao de Vendas
+REC-00549,Opportunity #549,vivareal.com.br
+REC-00550,Opportunity #550,zap.com.br - Vendas
+REC-00551,Opportunity #551,Google Busca
+REC-00552,Opportunity #552,WhatsApp Direto
+REC-00553,Opportunity #553,Viva Real SC - Locação
+REC-00554,Opportunity #554,Lead ZAP - Locação
+REC-00555,Opportunity #555,Google Search
+REC-00556,Opportunity #556,VIVA REAL IMOVEIS - Locação
+REC-00557,Opportunity #557,IMOVELWEB
+REC-00558,Opportunity #558,VIVAREAL_LEADS (2025)
+REC-00559,Opportunity #559,olx imoveis (2026)
+REC-00560,Opportunity #560,Portal Imovelweb - Floripa
+REC-00561,Opportunity #561,olx.com.br - Locação
+REC-00562,Opportunity #562,Zap Leads / Comercial
+REC-00563,Opportunity #563,Site Orgânico
+REC-00564,Opportunity #564,VIVAREAL_LEADS / Comercial
+REC-00565,Opportunity #565,Zap Leads / Comercial
+REC-00566,Opportunity #566,Google Search - Vendas
+REC-00567,Opportunity #567,ZAP_IMOVEIS - Floripa
+REC-00568,Opportunity #568,Campanha Facebook
+REC-00569,Opportunity #569,olx imoveis
+REC-00570,Opportunity #570,olx imoveis
+REC-00571,Opportunity #571,Portal VivaReal - Vendas
+REC-00572,Opportunity #572,Google Adwords - Locação
+REC-00573,Opportunity #573,Panfleto Centro
+REC-00574,Opportunity #574,Portal OLX / Comercial
+REC-00575,Opportunity #575,olx.com.br (2025)
+REC-00576,Opportunity #576,Instagram Stories - Locação
+REC-00577,Opportunity #577,VIVA REAL IMOVEIS - Vendas
+REC-00578,Opportunity #578,Google Busca - Locação
+REC-00579,Opportunity #579,VivaReal
+REC-00580,Opportunity #580,VivaReal *
+REC-00581,Opportunity #581,Facebook - Vendas
+REC-00582,Opportunity #582,viva real / Comercial
+REC-00583,Opportunity #583,Portal OLX
+REC-00584,Opportunity #584,Portal Viva Real
+REC-00585,Opportunity #585,Google Search - Floripa
+REC-00586,Opportunity #586,Google Busca - Locação
+REC-00587,Opportunity #587,Stand
+REC-00588,Opportunity #588,zap.com.br - Floripa
+REC-00589,Opportunity #589,Google - Floripa
+REC-00590,Opportunity #590,olx.com.br
+REC-00591,Opportunity #591,Website
+REC-00592,Opportunity #592,Insta Direct
+REC-00593,Opportunity #593,Campanha Facebook
+REC-00594,Opportunity #594,ZAP IMÓVEIS SC - Locação
+REC-00595,Opportunity #595,Google Search (2026)
+REC-00596,Opportunity #596,imovelweb.com.br
+REC-00597,Opportunity #597,Portal OLX / Comercial
+REC-00598,Opportunity #598,Meta_Leads
+REC-00599,Opportunity #599,WhatsApp Direto
+REC-00600,Opportunity #600,zap.com.br (2026)
+REC-00601,Opportunity #601,Website
+REC-00602,Opportunity #602,Google_Leads (2026)
+REC-00603,Opportunity #603,Portal Viva Real - Locação
+REC-00604,Opportunity #604,Lead VivaReal
+REC-00605,Opportunity #605,Portal VivaReal / Comercial
+REC-00606,Opportunity #606,Google Search - Vendas
+REC-00607,Opportunity #607,Google - Floripa
+REC-00608,Opportunity #608,Site (2025)
+REC-00609,Opportunity #609,Campanha Google - Vendas
+REC-00610,Opportunity #610,Portal OLX
+REC-00611,Opportunity #611,zap.com.br
+REC-00612,Opportunity #612,Portal Imovelweb *
+REC-00613,Opportunity #613,VIVA REAL IMOVEIS - Locação
+REC-00614,Opportunity #614,Imovelweb *
+REC-00615,Opportunity #615,ZAP_IMOVEIS
+REC-00616,Opportunity #616,OLX
+REC-00617,Opportunity #617,Imovelweb - Locação
+REC-00618,Opportunity #618,zapimoveis (2026)
+REC-00619,Opportunity #619,OLX-SC (2025)
+REC-00620,Opportunity #620,Google Busca
+REC-00621,Opportunity #621,FB_ADS
+REC-00622,Opportunity #622,ZAP_IMOVEIS - Floripa
+REC-00623,Opportunity #623,Lead ZAP - Locação
+REC-00624,Opportunity #624,Portal Viva Real - Vendas
+REC-00625,Opportunity #625,Google Search
+REC-00626,Opportunity #626,VIVA REAL IMOVEIS - Vendas
+REC-00627,Opportunity #627,ZAP (Portal) - Locação
+REC-00628,Opportunity #628,Portal VivaReal - Floripa
+REC-00629,Opportunity #629,Portal Viva Real
+REC-00630,Opportunity #630,FB_ADS
+REC-00631,Opportunity #631,Base Fria
+REC-00632,Opportunity #632,ZAP
+REC-00633,Opportunity #633,imovelweb.com.br (2025)
+REC-00634,Opportunity #634,Organico Site
+REC-00635,Opportunity #635,Imovelweb - Locação
+REC-00636,Opportunity #636,VIVAREAL_LEADS / Comercial
+REC-00637,Opportunity #637,VIVAREAL_LEADS / Comercial
+REC-00638,Opportunity #638,IG_ADS - Floripa
+REC-00639,Opportunity #639,Zap Direto Comercial
+REC-00640,Opportunity #640,Portal OLX / Comercial
+REC-00641,Opportunity #641,Insta - Vendas
+REC-00642,Opportunity #642,VIVA REAL IMOVEIS (2026)
+REC-00643,Opportunity #643,VIVAREAL_LEADS / Comercial
+REC-00644,Opportunity #644,Insta *
+REC-00645,Opportunity #645,ZAP / Comercial
+REC-00646,Opportunity #646,Site Orgânico *
+REC-00647,Opportunity #647,Lead ZAP - Locação
+REC-00648,Opportunity #648,Meta Ads
+REC-00649,Opportunity #649,Campanha Facebook
+REC-00650,Opportunity #650,Indicação
+REC-00651,Opportunity #651,GOOGLE_CPC
+REC-00652,Opportunity #652,viva real
+REC-00653,Opportunity #653,Face Ads (2025)
+REC-00654,Opportunity #654,Google Search (2025)
+REC-00655,Opportunity #655,VIVA REAL IMOVEIS - Locação
+REC-00656,Opportunity #656,Portal Viva Real
+REC-00657,Opportunity #657,Google Adwords - Floripa
+REC-00658,Opportunity #658,Relacionamento
+REC-00659,Opportunity #659,viva real
+REC-00660,Opportunity #660,zap.com.br
+REC-00661,Opportunity #661,Website - Vendas
+REC-00662,Opportunity #662,Google_Leads - Locação
+REC-00663,Opportunity #663,zapimoveis - Floripa
+REC-00664,Opportunity #664,OLX-SC - Vendas
+REC-00665,Opportunity #665,Google Ads - Vendas
+REC-00666,Opportunity #666,OLX_BR / Comercial
+REC-00667,Opportunity #667,Face Ads
+REC-00668,Opportunity #668,viva real
+REC-00669,Opportunity #669,Facebook - Floripa
+REC-00670,Opportunity #670,Portal VivaReal
+REC-00671,Opportunity #671,OLX-SC (2025)
+REC-00672,Opportunity #672,Campanha Instagram
+REC-00673,Opportunity #673,Viva-Real
+REC-00674,Opportunity #674,Imovelweb / Comercial
+REC-00675,Opportunity #675,Viva-Real
+REC-00676,Opportunity #676,VivaReal *
+REC-00677,Opportunity #677,Google - Floripa
+REC-00678,Opportunity #678,Google Busca
+REC-00679,Opportunity #679,Google Search - Floripa
+REC-00680,Opportunity #680,OLX-SC
+REC-00681,Opportunity #681,Portal Zap Imóveis / Comercial
+REC-00682,Opportunity #682,Face Ads - Vendas
+REC-00683,Opportunity #683,Website
+REC-00684,Opportunity #684,Face Ads (2025)
+REC-00685,Opportunity #685,Imovelweb / Comercial
+REC-00686,Opportunity #686,Lead ZAP
+REC-00687,Opportunity #687,viva real (2025)
+REC-00688,Opportunity #688,Portal VivaReal
+REC-00689,Opportunity #689,ZAP_IMOVEIS - Locação
+REC-00690,Opportunity #690,Portal VivaReal - Vendas
+REC-00691,Opportunity #691,Website - Vendas
+REC-00692,Opportunity #692,www.zapimoveis.com.br *
+REC-00693,Opportunity #693,Meta_Leads (2025)
+REC-00694,Opportunity #694,Relacionamento
+REC-00695,Opportunity #695,Acesso Direto Site
+REC-00696,Opportunity #696,Google Ads
+REC-00697,Opportunity #697,Viva Real SC - Locação
+REC-00698,Opportunity #698,Site Orgânico *
+REC-00699,Opportunity #699,Relacionamento
+REC-00700,Opportunity #700,Site
+REC-00701,Opportunity #701,Organico Site
+REC-00702,Opportunity #702,VivaReal / Comercial
+REC-00703,Opportunity #703,IMOVELWEB
+REC-00704,Opportunity #704,Viva Real SC - Locação
+REC-00705,Opportunity #705,viva real / Comercial
+REC-00706,Opportunity #706,Indicacao
+REC-00707,Opportunity #707,ZAP (Portal) - Vendas
+REC-00708,Opportunity #708,Relacionamento
+REC-00709,Opportunity #709,Imovelweb - Locação
+REC-00710,Opportunity #710,zapimoveis (2026)
+REC-00711,Opportunity #711,vivareal.com.br
+REC-00712,Opportunity #712,Portal ZAP
+REC-00713,Opportunity #713,ZAP (Portal) - Vendas
+REC-00714,Opportunity #714,Portal VivaReal *
+REC-00715,Opportunity #715,www.zapimoveis.com.br *
+REC-00716,Opportunity #716,Portal OLX
+REC-00717,Opportunity #717,vivareal.com.br
+REC-00718,Opportunity #718,ZAP IMÓVEIS SC - Locação
+REC-00719,Opportunity #719,Google Search
+REC-00720,Opportunity #720,Lead OLX *
+REC-00721,Opportunity #721,Organico Site
+REC-00722,Opportunity #722,IMOVELWEB
+REC-00723,Opportunity #723,Evento Construtora
+REC-00724,Opportunity #724,olx imoveis (2026)
+REC-00725,Opportunity #725,Viva-Real
+REC-00726,Opportunity #726,olx imoveis (2026)
+REC-00727,Opportunity #727,Site Orgânico
+REC-00728,Opportunity #728,LinkedIn Orgânico
+REC-00729,Opportunity #729,Contato WhatsApp
+REC-00730,Opportunity #730,Face Ads
+REC-00731,Opportunity #731,ZAP *
+REC-00732,Opportunity #732,Google Adwords (2025)
+REC-00733,Opportunity #733,Imovelweb (2025)
+REC-00734,Opportunity #734,Meta_Leads *
+REC-00735,Opportunity #735,Carteira
+REC-00736,Opportunity #736,Website - Floripa
+REC-00737,Opportunity #737,Google Search - Vendas
+REC-00738,Opportunity #738,Facebook - Vendas
+REC-00739,Opportunity #739,OLX_BR / Comercial
+REC-00740,Opportunity #740,Portal ZAP
+REC-00741,Opportunity #741,IMOVELWEB - Locação
+REC-00742,Opportunity #742,Google / Comercial
+REC-00743,Opportunity #743,OLX Imóveis / Comercial
+REC-00744,Opportunity #744,Indicacao
+REC-00745,Opportunity #745,ZAP / Comercial
+REC-00746,Opportunity #746,OLX_BR
+REC-00747,Opportunity #747,Google Search / Comercial
+REC-00748,Opportunity #748,Portal Imovelweb
+REC-00749,Opportunity #749,Organico Site
+REC-00750,Opportunity #750,Lead OLX
+REC-00751,Opportunity #751,Portal Zap Imóveis / Comercial
+REC-00752,Opportunity #752,olx.com.br
+REC-00753,Opportunity #753,Campanha Instagram - Vendas
+REC-00754,Opportunity #754,OLX Imóveis / Comercial
+REC-00755,Opportunity #755,Meta Ads
+REC-00756,Opportunity #756,Whats
+REC-00757,Opportunity #757,Contato WhatsApp
+REC-00758,Opportunity #758,Google Search - Locação
+REC-00759,Opportunity #759,AdWords
+REC-00760,Opportunity #760,Site Orgânico *
+REC-00761,Opportunity #761,Visita Espontânea
+REC-00762,Opportunity #762,Google Ads
+REC-00763,Opportunity #763,Campanha Instagram *
+REC-00764,Opportunity #764,Campanha Google - Locação
+REC-00765,Opportunity #765,Google Ads - Vendas
+REC-00766,Opportunity #766,Organico Site
+REC-00767,Opportunity #767,Lead OLX *
+REC-00768,Opportunity #768,Facebook *
+REC-00769,Opportunity #769,Site Institucional
+REC-00770,Opportunity #770,Portal VivaReal - Floripa
+REC-00771,Opportunity #771,Lead ZAP *
+REC-00772,Opportunity #772,zap imoveis - Floripa
+REC-00773,Opportunity #773,VivaReal
+REC-00774,Opportunity #774,OLX
+REC-00775,Opportunity #775,Campanha Google - Locação
+REC-00776,Opportunity #776,Portal OLX / Comercial
+REC-00777,Opportunity #777,olx imoveis (2025)
+REC-00778,Opportunity #778,WPP
+REC-00779,Opportunity #779,ZAP (Portal)
+REC-00780,Opportunity #780,ZAP
+REC-00781,Opportunity #781,Placa no Imóvel
+REC-00782,Opportunity #782,FB_ADS - Floripa
+REC-00783,Opportunity #783,IMOVELWEB
+REC-00784,Opportunity #784,Imóvel Web - Locação
+REC-00785,Opportunity #785,Organico Site
+REC-00786,Opportunity #786,Insta
+REC-00787,Opportunity #787,Meta Ads - Vendas
+REC-00788,Opportunity #788,Portal VivaReal / Comercial
+REC-00789,Opportunity #789,OLX Imóveis / Comercial
+REC-00790,Opportunity #790,Meta_Leads *
+REC-00791,Opportunity #791,AdWords (2025)
+REC-00792,Opportunity #792,Portal Zap Imóveis (2025)
+REC-00793,Opportunity #793,Portal ZAP
+REC-00794,Opportunity #794,OLX Imóveis
+REC-00795,Opportunity #795,Lead VivaReal
+REC-00796,Opportunity #796,olx.com.br - Floripa
+REC-00797,Opportunity #797,Portal VivaReal - Locação
+REC-00798,Opportunity #798,Portal VivaReal - Floripa
+REC-00799,Opportunity #799,Instagram
+REC-00800,Opportunity #800,Imovelweb (2025)
+REC-00801,Opportunity #801,ZAP IMÓVEIS SC
+REC-00802,Opportunity #802,Google Adwords (2025)
+REC-00803,Opportunity #803,LinkedIn Orgânico
+REC-00804,Opportunity #804,Website - Vendas
+REC-00805,Opportunity #805,OLX Imóveis / Comercial
+REC-00806,Opportunity #806,Facebook
+REC-00807,Opportunity #807,Google Adwords - Locação
+REC-00808,Opportunity #808,Imóvel Web
+REC-00809,Opportunity #809,Lead ZAP
+REC-00810,Opportunity #810,Indicação Cliente
+REC-00811,Opportunity #811,TikTok Imóveis
+REC-00812,Opportunity #812,Site - Locação
+REC-00813,Opportunity #813,Google Ads (2025)
+REC-00814,Opportunity #814,Google - Floripa
+REC-00815,Opportunity #815,Lead ZAP
+REC-00816,Opportunity #816,Site - Locação
+REC-00817,Opportunity #817,Outdoor SC-401
+REC-00818,Opportunity #818,AdWords
+REC-00819,Opportunity #819,Portal OLX (2025)
+REC-00820,Opportunity #820,Website
+REC-00821,Opportunity #821,IMOVELWEB - Locação
+REC-00822,Opportunity #822,OLX_BR
+REC-00823,Opportunity #823,Panfleto Centro
+REC-00824,Opportunity #824,Site Orgânico (2025)
+REC-00825,Opportunity #825,Portal Zap Imóveis (2025)
+REC-00826,Opportunity #826,olx.com.br - Floripa
+REC-00827,Opportunity #827,Google_Leads (2026)
+REC-00828,Opportunity #828,ZAP_IMOVEIS - Floripa
+REC-00829,Opportunity #829,viva real (2025)
+REC-00830,Opportunity #830,Google Adwords - Floripa
+REC-00831,Opportunity #831,Meta Ads
+REC-00832,Opportunity #832,Portal Viva Real - Locação
+REC-00833,Opportunity #833,Google Busca
+REC-00834,Opportunity #834,VIVA REAL IMOVEIS - Vendas
+REC-00835,Opportunity #835,Insta
+REC-00836,Opportunity #836,zap.com.br - Floripa
+REC-00837,Opportunity #837,Campanha Google *
+REC-00838,Opportunity #838,Facebook Lead Ads
+REC-00839,Opportunity #839,olx imoveis (2026)
+REC-00840,Opportunity #840,olx.com.br (2025)
+REC-00841,Opportunity #841,ZAP-Imóveis
+REC-00842,Opportunity #842,Facebook Lead Ads
+REC-00843,Opportunity #843,Google Search (2025)
+REC-00844,Opportunity #844,Portal Viva Real - Locação
+REC-00845,Opportunity #845,Placa no Imóvel
+REC-00846,Opportunity #846,VIVAREAL_LEADS / Comercial
+REC-00847,Opportunity #847,olx.com.br (2025)
+REC-00848,Opportunity #848,GOOGLE_CPC (2026)
+REC-00849,Opportunity #849,Viva Real SC - Locação
+REC-00850,Opportunity #850,VIVA REAL IMOVEIS - Vendas
+REC-00851,Opportunity #851,Google Search (2025)
+REC-00852,Opportunity #852,Campanha Google *
+REC-00853,Opportunity #853,Website
+REC-00854,Opportunity #854,WhatsApp
+REC-00855,Opportunity #855,Face Ads
+REC-00856,Opportunity #856,Google Busca (2025)
+REC-00857,Opportunity #857,Portal ZAP - Floripa
+REC-00858,Opportunity #858,olx.com.br
+REC-00859,Opportunity #859,Base Fria
+REC-00860,Opportunity #860,Google_Leads (2026)
+REC-00861,Opportunity #861,ZAP IMÓVEIS SC
+REC-00862,Opportunity #862,Site (2025)
+REC-00863,Opportunity #863,IMOVELWEB *
+REC-00864,Opportunity #864,Pesquisa Google
+REC-00865,Opportunity #865,Google
+REC-00866,Opportunity #866,Google / Comercial
+REC-00867,Opportunity #867,OLX-SC - Vendas
+REC-00868,Opportunity #868,ZAP (Portal) - Vendas
+REC-00869,Opportunity #869,Evento Construtora
+REC-00870,Opportunity #870,Indicação Cliente
+REC-00871,Opportunity #871,IG_ADS *
+REC-00872,Opportunity #872,Google Ads (2025)
+REC-00873,Opportunity #873,Google_Leads (2026)
+REC-00874,Opportunity #874,Google_Leads
+REC-00875,Opportunity #875,Google Adwords
+REC-00876,Opportunity #876,ZAP-Imóveis
+REC-00877,Opportunity #877,Portal VivaReal - Vendas
+REC-00878,Opportunity #878,Insta Direct
+REC-00879,Opportunity #879,ZAP (Portal) - Locação
+REC-00880,Opportunity #880,Plantao de Vendas
+REC-00881,Opportunity #881,WhatsApp Direto
+REC-00882,Opportunity #882,VIVA REAL IMOVEIS - Vendas
+REC-00883,Opportunity #883,Viva-Real
+REC-00884,Opportunity #884,FB_ADS - Floripa
+REC-00885,Opportunity #885,WhatsApp Direto
+REC-00886,Opportunity #886,Evento Construtora
+REC-00887,Opportunity #887,zap imoveis / Comercial
+REC-00888,Opportunity #888,Facebook - Floripa
+REC-00889,Opportunity #889,ZAP (Portal) - Locação
+REC-00890,Opportunity #890,Instagram *
+REC-00891,Opportunity #891,ZAP IMÓVEIS SC - Vendas
+REC-00892,Opportunity #892,ZAP IMÓVEIS SC - Locação
+REC-00893,Opportunity #893,Plantao de Vendas
+REC-00894,Opportunity #894,Portal Zap Imóveis
+REC-00895,Opportunity #895,Lead OLX
+REC-00896,Opportunity #896,Google Search / Comercial
+REC-00897,Opportunity #897,Acesso Direto Site
+REC-00898,Opportunity #898,Facebook Lead Ads
+REC-00899,Opportunity #899,Face Ads (2025)
+REC-00900,Opportunity #900,Organico Site
+REC-00901,Opportunity #901,ZAP IMÓVEIS SC
+REC-00902,Opportunity #902,olx.com.br
+REC-00903,Opportunity #903,Imovelweb / Comercial
+REC-00904,Opportunity #904,imovelweb.com.br *
+REC-00905,Opportunity #905,Feirão Caixa 2026
+REC-00906,Opportunity #906,Google Busca - Locação
+REC-00907,Opportunity #907,Google Busca (2025)
+REC-00908,Opportunity #908,Relacionamento
+REC-00909,Opportunity #909,imovelweb.com.br *
+REC-00910,Opportunity #910,Google (2026)
+REC-00911,Opportunity #911,Facebook - Floripa
+REC-00912,Opportunity #912,Lead OLX
+REC-00913,Opportunity #913,viva real - Floripa
+REC-00914,Opportunity #914,Site - Locação
+REC-00915,Opportunity #915,olx.com.br - Locação
+REC-00916,Opportunity #916,Campanha Facebook
+REC-00917,Opportunity #917,SITE_ORGANICO
+REC-00918,Opportunity #918,ZAP (Portal)
+REC-00919,Opportunity #919,Meta Ads (2025)
+REC-00920,Opportunity #920,imovelweb.com.br *
+REC-00921,Opportunity #921,ZAP
+REC-00922,Opportunity #922,Meta_Leads (2025)
+REC-00923,Opportunity #923,Portal Viva Real - Locação
+REC-00924,Opportunity #924,Google Search - Vendas
+REC-00925,Opportunity #925,ZAP IMÓVEIS SC - Locação
+REC-00926,Opportunity #926,Campanha Instagram *
+REC-00927,Opportunity #927,zapimoveis *
+REC-00928,Opportunity #928,Meta Ads - Vendas
+REC-00929,Opportunity #929,Google Search (2025)
+REC-00930,Opportunity #930,Viva Real SC - Locação
+REC-00931,Opportunity #931,Face
+REC-00932,Opportunity #932,TikTok Imóveis
+REC-00933,Opportunity #933,Google Adwords - Locação
+REC-00934,Opportunity #934,Viva-Real
+REC-00935,Opportunity #935,IMOVELWEB - Locação
+REC-00936,Opportunity #936,OLX-SC - Vendas
+REC-00937,Opportunity #937,Plantao de Vendas
+REC-00938,Opportunity #938,Portal VivaReal *
+REC-00939,Opportunity #939,Relacionamento
+REC-00940,Opportunity #940,ZAP / Comercial
+REC-00941,Opportunity #941,OLX-SC (2025)
+REC-00942,Opportunity #942,Imovelweb
+REC-00943,Opportunity #943,zapimoveis *
+REC-00944,Opportunity #944,Site - Locação
+REC-00945,Opportunity #945,Indicacao
+REC-00946,Opportunity #946,Lead OLX *
+REC-00947,Opportunity #947,Indicação Corretor
+REC-00948,Opportunity #948,IMOVELWEB - Locação
+REC-00949,Opportunity #949,ZAP_IMOVEIS - Floripa
+REC-00950,Opportunity #950,Plantão
+REC-00951,Opportunity #951,Google Search - Floripa
+REC-00952,Opportunity #952,Insta - Vendas
+REC-00953,Opportunity #953,Indicação
+REC-00954,Opportunity #954,OLX Imóveis / Comercial
+REC-00955,Opportunity #955,Imóvel Web
+REC-00956,Opportunity #956,Insta Direct
+REC-00957,Opportunity #957,ZAP_IMOVEIS - Locação
+REC-00958,Opportunity #958,IMOVELWEB - Locação
+REC-00959,Opportunity #959,Base Fria
+REC-00960,Opportunity #960,Instagram *
+REC-00961,Opportunity #961,Google Adwords - Floripa
+REC-00962,Opportunity #962,Portal VivaReal - Floripa
+REC-00963,Opportunity #963,Instagram Stories
+REC-00964,Opportunity #964,ZAP-Imóveis *
+REC-00965,Opportunity #965,Face Ads - Vendas
+REC-00966,Opportunity #966,Carteira
+REC-00967,Opportunity #967,Google Search - Floripa
+REC-00968,Opportunity #968,Campanha Google - Vendas
+REC-00969,Opportunity #969,Google Adwords (2025)
+REC-00970,Opportunity #970,ZAP
+REC-00971,Opportunity #971,Carteira
+REC-00972,Opportunity #972,Zap Direto Comercial
+REC-00973,Opportunity #973,AdWords
+REC-00974,Opportunity #974,Google Adwords - Locação
+REC-00975,Opportunity #975,Google Busca (2025)
+REC-00976,Opportunity #976,Face Ads (2025)
+REC-00977,Opportunity #977,Google (2026)
+REC-00978,Opportunity #978,Facebook - Vendas
+REC-00979,Opportunity #979,Placa
+REC-00980,Opportunity #980,Instagram Stories - Locação
+REC-00981,Opportunity #981,Portal VivaReal / Comercial
+REC-00982,Opportunity #982,Portal VivaReal / Comercial
+REC-00983,Opportunity #983,VivaReal *
+REC-00984,Opportunity #984,Google Search
+REC-00985,Opportunity #985,Facebook - Floripa
+REC-00986,Opportunity #986,Zap Leads / Comercial
+REC-00987,Opportunity #987,Google Ads (2025)
+REC-00988,Opportunity #988,Site - Locação
+REC-00989,Opportunity #989,Google Ads (2025)
+REC-00990,Opportunity #990,Google Search (2025)
+REC-00991,Opportunity #991,IG_ADS
+REC-00992,Opportunity #992,Portal VivaReal - Vendas
+REC-00993,Opportunity #993,VIVA REAL IMOVEIS
+REC-00994,Opportunity #994,Contato WhatsApp
+REC-00995,Opportunity #995,zap.com.br - Vendas
+REC-00996,Opportunity #996,ZAP / Comercial
+REC-00997,Opportunity #997,Campanha Google - Locação
+REC-00998,Opportunity #998,viva real (2025)
+REC-00999,Opportunity #999,Placa no Imóvel
+REC-01000,Opportunity #1000,OLX
+REC-01001,Opportunity #1001,Google / Comercial
+REC-01002,Opportunity #1002,zapimoveis (2026)
+REC-01003,Opportunity #1003,Google Busca
+REC-01004,Opportunity #1004,VivaReal *
+REC-01005,Opportunity #1005,Indicação Corretor
+REC-01006,Opportunity #1006,Google Adwords
+REC-01007,Opportunity #1007,Google Search - Vendas
+REC-01008,Opportunity #1008,Face
+REC-01009,Opportunity #1009,Facebook
+REC-01010,Opportunity #1010,ZAP-Imóveis
+REC-01011,Opportunity #1011,ZAP (Portal)
+REC-01012,Opportunity #1012,Site Orgânico
+REC-01013,Opportunity #1013,Zap Leads / Comercial
+REC-01014,Opportunity #1014,Website - Floripa
+REC-01015,Opportunity #1015,OLX-SC (2025)
+REC-01016,Opportunity #1016,ZAP IMÓVEIS SC / Comercial
+REC-01017,Opportunity #1017,vivareal.com.br
+REC-01018,Opportunity #1018,IG_ADS - Floripa
+REC-01019,Opportunity #1019,Site Institucional - Locação
+REC-01020,Opportunity #1020,olx.com.br - Floripa
+REC-01021,Opportunity #1021,Campanha Facebook - Locação
+REC-01022,Opportunity #1022,olx.com.br - Locação
+REC-01023,Opportunity #1023,Insta Direct
+REC-01024,Opportunity #1024,Site Orgânico *
+REC-01025,Opportunity #1025,Insta - Vendas
+REC-01026,Opportunity #1026,viva real - Floripa
+REC-01027,Opportunity #1027,Meta_Leads - Locação
+REC-01028,Opportunity #1028,ZAP (Portal) - Locação
+REC-01029,Opportunity #1029,Site Orgânico
+REC-01030,Opportunity #1030,Facebook
+REC-01031,Opportunity #1031,Facebook - Vendas
+REC-01032,Opportunity #1032,Portal VivaReal - Locação
+REC-01033,Opportunity #1033,zap imoveis
+REC-01034,Opportunity #1034,Face Ads - Floripa
+REC-01035,Opportunity #1035,zapimoveis (2026)
+REC-01036,Opportunity #1036,Google - Floripa
+REC-01037,Opportunity #1037,FB_ADS - Floripa
+REC-01038,Opportunity #1038,olx.com.br - Floripa
+REC-01039,Opportunity #1039,olx.com.br
+REC-01040,Opportunity #1040,Site Orgânico (2025)
+REC-01041,Opportunity #1041,Portal OLX / Comercial
+REC-01042,Opportunity #1042,Pesquisa Google
+REC-01043,Opportunity #1043,Facebook Lead Ads
+REC-01044,Opportunity #1044,GOOGLE_CPC (2026)
+REC-01045,Opportunity #1045,Insta - Vendas
+REC-01046,Opportunity #1046,imovelweb.com.br - Vendas
+REC-01047,Opportunity #1047,zap.com.br (2026)
+REC-01048,Opportunity #1048,zap.com.br
+REC-01049,Opportunity #1049,Insta *
+REC-01050,Opportunity #1050,Website
+REC-01051,Opportunity #1051,zapimoveis / Comercial
+REC-01052,Opportunity #1052,OLX-SC (2025)
+REC-01053,Opportunity #1053,Imovelweb
+REC-01054,Opportunity #1054,IG_ADS - Floripa
+REC-01055,Opportunity #1055,Portal Imovelweb
+REC-01056,Opportunity #1056,GOOGLE_CPC (2026)
+REC-01057,Opportunity #1057,zap.com.br (2026)
+REC-01058,Opportunity #1058,IMOVELWEB - Locação
+REC-01059,Opportunity #1059,OLX_BR / Comercial
+REC-01060,Opportunity #1060,Portal Zap Imóveis (2025)
+REC-01061,Opportunity #1061,Imovelweb / Comercial
+REC-01062,Opportunity #1062,Parceiro
+REC-01063,Opportunity #1063,Portal ZAP - Locação
+REC-01064,Opportunity #1064,Face Ads - Floripa
+REC-01065,Opportunity #1065,Portal VivaReal / Comercial
+REC-01066,Opportunity #1066,Website - Floripa
+REC-01067,Opportunity #1067,ZAP-Imóveis / Comercial
+REC-01068,Opportunity #1068,zapimoveis *
+REC-01069,Opportunity #1069,Face Ads - Floripa
+REC-01070,Opportunity #1070,Lead OLX *
+REC-01071,Opportunity #1071,AdWords (2025)
+REC-01072,Opportunity #1072,olx imoveis (2025)
+REC-01073,Opportunity #1073,Lead ZAP *
+REC-01074,Opportunity #1074,Campanha Google - Vendas
+REC-01075,Opportunity #1075,Google Search (2026)
+REC-01076,Opportunity #1076,ZAP-Imóveis - Locação
+REC-01077,Opportunity #1077,Face Ads
+REC-01078,Opportunity #1078,Campanha Instagram - Vendas
+REC-01079,Opportunity #1079,Google - Floripa
+REC-01080,Opportunity #1080,Zap Leads / Comercial
+REC-01081,Opportunity #1081,olx.com.br *
+REC-01082,Opportunity #1082,Acesso Direto Site
+REC-01083,Opportunity #1083,zapimoveis (2026)
+REC-01084,Opportunity #1084,Website
+REC-01085,Opportunity #1085,ZAP IMÓVEIS SC - Vendas
+REC-01086,Opportunity #1086,Imóvel Web - Locação
+REC-01087,Opportunity #1087,WPP
+REC-01088,Opportunity #1088,ZAP IMÓVEIS SC / Comercial
+REC-01089,Opportunity #1089,Site Orgânico (2025)
+REC-01090,Opportunity #1090,Meta_Leads (2025)
+REC-01091,Opportunity #1091,Lead ZAP - Locação
+REC-01092,Opportunity #1092,zapimoveis - Vendas
+REC-01093,Opportunity #1093,Site
+REC-01094,Opportunity #1094,WPP
+REC-01095,Opportunity #1095,ZAP *
+REC-01096,Opportunity #1096,Lead VivaReal
+REC-01097,Opportunity #1097,Lead ZAP - Floripa
+REC-01098,Opportunity #1098,Zap Direto Comercial
+REC-01099,Opportunity #1099,Google Busca
+REC-01100,Opportunity #1100,Whats
+REC-01101,Opportunity #1101,Placa no Imóvel
+REC-01102,Opportunity #1102,Parceiro
+REC-01103,Opportunity #1103,Face Ads - Floripa
+REC-01104,Opportunity #1104,VIVA REAL IMOVEIS - Locação
+REC-01105,Opportunity #1105,Portal VivaReal
+REC-01106,Opportunity #1106,imovelweb.com.br
+REC-01107,Opportunity #1107,Instagram
+REC-01108,Opportunity #1108,Campanha Google
+REC-01109,Opportunity #1109,viva real - Floripa
+REC-01110,Opportunity #1110,ZAP - Locação
+REC-01111,Opportunity #1111,Meta Ads
+REC-01112,Opportunity #1112,Meta_Leads *
+REC-01113,Opportunity #1113,Google Search
+REC-01114,Opportunity #1114,VIVAREAL_LEADS
+REC-01115,Opportunity #1115,Site Institucional - Locação
+REC-01116,Opportunity #1116,ZAP_IMOVEIS - Floripa
+REC-01117,Opportunity #1117,Plantao de Vendas
+REC-01118,Opportunity #1118,VIVA REAL IMOVEIS - Locação
+REC-01119,Opportunity #1119,Instagram Stories - Locação
+REC-01120,Opportunity #1120,Site Institucional - Locação
+REC-01121,Opportunity #1121,Portal Viva Real
+REC-01122,Opportunity #1122,Google Ads
+REC-01123,Opportunity #1123,Google Adwords (2025)
+REC-01124,Opportunity #1124,ZAP_IMOVEIS - Locação
+REC-01125,Opportunity #1125,imovelweb.com.br (2025)
+REC-01126,Opportunity #1126,Portal VivaReal - Floripa
+REC-01127,Opportunity #1127,FB_ADS - Floripa
+REC-01128,Opportunity #1128,Website - Vendas
+REC-01129,Opportunity #1129,Insta - Vendas
+REC-01130,Opportunity #1130,Zap Leads
+REC-01131,Opportunity #1131,Site (2025)
+REC-01132,Opportunity #1132,olx imoveis (2026)
+REC-01133,Opportunity #1133,OLX Imóveis - Floripa
+REC-01134,Opportunity #1134,olx.com.br - Locação
+REC-01135,Opportunity #1135,Base Fria
+REC-01136,Opportunity #1136,Google_Leads - Locação
+REC-01137,Opportunity #1137,zap imoveis
+REC-01138,Opportunity #1138,Panfleto Centro
+REC-01139,Opportunity #1139,Indicacao
+REC-01140,Opportunity #1140,zapimoveis (2026)
+REC-01141,Opportunity #1141,imovelweb.com.br (2025)
+REC-01142,Opportunity #1142,Google Ads - Vendas
+REC-01143,Opportunity #1143,Face Ads - Floripa
+REC-01144,Opportunity #1144,Google Adwords (2025)
+REC-01145,Opportunity #1145,ZAP_IMOVEIS - Locação
+REC-01146,Opportunity #1146,ZAP IMÓVEIS SC - Locação
+REC-01147,Opportunity #1147,Google Adwords - Floripa
+REC-01148,Opportunity #1148,Google Search (2025)
+REC-01149,Opportunity #1149,Imovelweb (2025)
+REC-01150,Opportunity #1150,zap.com.br - Floripa
+REC-01151,Opportunity #1151,Google Search - Locação
+REC-01152,Opportunity #1152,ZAP-Imóveis - Locação
+REC-01153,Opportunity #1153,Pesquisa Google
+REC-01154,Opportunity #1154,Lead ZAP - Locação
+REC-01155,Opportunity #1155,Pesquisa Google
+REC-01156,Opportunity #1156,Whats
+REC-01157,Opportunity #1157,imovelweb.com.br *
+REC-01158,Opportunity #1158,Lead ZAP - Locação
+REC-01159,Opportunity #1159,Portal Zap Imóveis
+REC-01160,Opportunity #1160,imovelweb.com.br (2025)
+REC-01161,Opportunity #1161,Stand
+REC-01162,Opportunity #1162,Viva Real SC - Locação
+REC-01163,Opportunity #1163,Instagram *
+REC-01164,Opportunity #1164,zap.com.br - Floripa
+REC-01165,Opportunity #1165,Google Search - Floripa
+REC-01166,Opportunity #1166,VIVAREAL_LEADS (2025)
+REC-01167,Opportunity #1167,FB_ADS
+REC-01168,Opportunity #1168,ZAP IMÓVEIS SC - Vendas
+REC-01169,Opportunity #1169,Instagram Stories - Locação
+REC-01170,Opportunity #1170,OLX-SC - Vendas
+REC-01171,Opportunity #1171,Imóvel Web
+REC-01172,Opportunity #1172,Portal VivaReal *
+REC-01173,Opportunity #1173,Portal Imovelweb / Comercial
+REC-01174,Opportunity #1174,ZAP-Imóveis
+REC-01175,Opportunity #1175,Lead ZAP *
+REC-01176,Opportunity #1176,OLX Imóveis (2025)
+REC-01177,Opportunity #1177,IMOVELWEB (2025)
+REC-01178,Opportunity #1178,www.zapimoveis.com.br *
+REC-01179,Opportunity #1179,ZAP / Comercial
+REC-01180,Opportunity #1180,ZAP-Imóveis
+REC-01181,Opportunity #1181,VIVA REAL IMOVEIS
+REC-01182,Opportunity #1182,zap imoveis / Comercial
+REC-01183,Opportunity #1183,AdWords (2025)
+REC-01184,Opportunity #1184,Portal Imovelweb
+REC-01185,Opportunity #1185,VIVA REAL IMOVEIS - Vendas
+REC-01186,Opportunity #1186,zap.com.br (2026)
+REC-01187,Opportunity #1187,Meta_Leads
+REC-01188,Opportunity #1188,zap.com.br
+REC-01189,Opportunity #1189,Acesso Direto Site
+REC-01190,Opportunity #1190,Base Fria
+REC-01191,Opportunity #1191,Plantão
+REC-01192,Opportunity #1192,Google Search
+REC-01193,Opportunity #1193,IG_ADS - Floripa
+REC-01194,Opportunity #1194,Plantão
+REC-01195,Opportunity #1195,Stand
+REC-01196,Opportunity #1196,Lead OLX - Locação
+REC-01197,Opportunity #1197,olx imoveis (2026)
+REC-01198,Opportunity #1198,Base Fria
+REC-01199,Opportunity #1199,WhatsApp Direto
+REC-01200,Opportunity #1200,zapimoveis (2026)
+REC-01201,Opportunity #1201,olx imoveis (2025)
+REC-01202,Opportunity #1202,ZAP_IMOVEIS - Locação
+REC-01203,Opportunity #1203,Site Institucional
+REC-01204,Opportunity #1204,Google Adwords (2025)
+REC-01205,Opportunity #1205,Portal VivaReal
+REC-01206,Opportunity #1206,IMOVELWEB *
+REC-01207,Opportunity #1207,www.zapimoveis.com.br
+REC-01208,Opportunity #1208,Google Adwords - Floripa
+REC-01209,Opportunity #1209,VIVA REAL IMOVEIS - Locação
+REC-01210,Opportunity #1210,VivaReal
+REC-01211,Opportunity #1211,Evento Construtora
+REC-01212,Opportunity #1212,Google Adwords
+REC-01213,Opportunity #1213,Portal Imovelweb *
+REC-01214,Opportunity #1214,Viva-Real
+REC-01215,Opportunity #1215,Site Orgânico (2025)
+REC-01216,Opportunity #1216,Portal Imovelweb *
+REC-01217,Opportunity #1217,Lead ZAP
+REC-01218,Opportunity #1218,Portal ZAP - Locação
+REC-01219,Opportunity #1219,Portal Zap Imóveis
+REC-01220,Opportunity #1220,Website
+REC-01221,Opportunity #1221,Google
+REC-01222,Opportunity #1222,Imovelweb *
+REC-01223,Opportunity #1223,Zap Leads
+REC-01224,Opportunity #1224,Portal VivaReal *
+REC-01225,Opportunity #1225,Meta Ads
+REC-01226,Opportunity #1226,Site
+REC-01227,Opportunity #1227,Imóvel Web
+REC-01228,Opportunity #1228,Zap Leads / Comercial
+REC-01229,Opportunity #1229,Viva Real SC - Locação
+REC-01230,Opportunity #1230,Lead OLX
+REC-01231,Opportunity #1231,www.zapimoveis.com.br *
+REC-01232,Opportunity #1232,GOOGLE_CPC
+REC-01233,Opportunity #1233,Instagram Stories - Locação
+REC-01234,Opportunity #1234,Portal ZAP - Floripa
+REC-01235,Opportunity #1235,SITE_ORGANICO
+REC-01236,Opportunity #1236,ZAP IMÓVEIS SC / Comercial
+REC-01237,Opportunity #1237,LinkedIn Orgânico
+REC-01238,Opportunity #1238,FB_ADS
+REC-01239,Opportunity #1239,Google (2026)
+REC-01240,Opportunity #1240,Google (2026)
+REC-01241,Opportunity #1241,Google Adwords - Floripa
+REC-01242,Opportunity #1242,Site Orgânico *
+REC-01243,Opportunity #1243,Lead OLX
+REC-01244,Opportunity #1244,Site Orgânico (2025)
+REC-01245,Opportunity #1245,Google / Comercial
+REC-01246,Opportunity #1246,Insta
+REC-01247,Opportunity #1247,Indicação Corretor
+REC-01248,Opportunity #1248,olx.com.br
+REC-01249,Opportunity #1249,Face Ads (2025)
+REC-01250,Opportunity #1250,ZAP-Imóveis
+REC-01251,Opportunity #1251,Imovelweb - Locação
+REC-01252,Opportunity #1252,Indicação Corretor
+REC-01253,Opportunity #1253,olx.com.br - Locação
+REC-01254,Opportunity #1254,Instagram *
+REC-01255,Opportunity #1255,Lead ZAP *
+REC-01256,Opportunity #1256,CRM Antigo Import
+REC-01257,Opportunity #1257,VivaReal / Comercial
+REC-01258,Opportunity #1258,Site Orgânico *
+REC-01259,Opportunity #1259,Face
+REC-01260,Opportunity #1260,Lead VivaReal
+REC-01261,Opportunity #1261,IMOVELWEB (2025)
+REC-01262,Opportunity #1262,Portal VivaReal - Locação
+REC-01263,Opportunity #1263,olx imoveis (2025)
+REC-01264,Opportunity #1264,zapimoveis - Vendas
+REC-01265,Opportunity #1265,Site Orgânico
+REC-01266,Opportunity #1266,OLX_BR
+REC-01267,Opportunity #1267,Insta - Vendas
+REC-01268,Opportunity #1268,FB_ADS - Floripa
+REC-01269,Opportunity #1269,Carteira
+REC-01270,Opportunity #1270,OLX-SC (2025)
+REC-01271,Opportunity #1271,Campanha Instagram *
+REC-01272,Opportunity #1272,IMOVELWEB / Comercial
+REC-01273,Opportunity #1273,Google Search - Vendas
+REC-01274,Opportunity #1274,OLX-SC
+REC-01275,Opportunity #1275,Google Ads (2025)
+REC-01276,Opportunity #1276,www.zapimoveis.com.br *
+REC-01277,Opportunity #1277,VIVAREAL_LEADS / Comercial
+REC-01278,Opportunity #1278,Lead ZAP
+REC-01279,Opportunity #1279,Feirão Caixa 2026
+REC-01280,Opportunity #1280,Portal Imovelweb / Comercial
+REC-01281,Opportunity #1281,AdWords (2025)
+REC-01282,Opportunity #1282,ZAP / Comercial
+REC-01283,Opportunity #1283,LinkedIn Orgânico
+REC-01284,Opportunity #1284,Viva-Real
+REC-01285,Opportunity #1285,Lead OLX *
+REC-01286,Opportunity #1286,viva real / Comercial
+REC-01287,Opportunity #1287,Visita Espontânea
+REC-01288,Opportunity #1288,ZAP_IMOVEIS
+REC-01289,Opportunity #1289,OLX-SC (2025)
+REC-01290,Opportunity #1290,ZAP_IMOVEIS - Locação
+REC-01291,Opportunity #1291,IG_ADS *
+REC-01292,Opportunity #1292,Facebook *
+REC-01293,Opportunity #1293,olx.com.br
+REC-01294,Opportunity #1294,Google Adwords - Locação
+REC-01295,Opportunity #1295,Rádio CBN
+REC-01296,Opportunity #1296,Campanha Google - Locação
+REC-01297,Opportunity #1297,Face Ads - Floripa
+REC-01298,Opportunity #1298,olx imoveis (2025)
+REC-01299,Opportunity #1299,ZAP (Portal) - Vendas
+REC-01300,Opportunity #1300,Meta Ads (2025)
+REC-01301,Opportunity #1301,Meta Ads
+REC-01302,Opportunity #1302,imovelweb.com.br *
+REC-01303,Opportunity #1303,Facebook Lead Ads
+REC-01304,Opportunity #1304,VIVA REAL IMOVEIS (2026)
+REC-01305,Opportunity #1305,Meta_Leads (2025)
+REC-01306,Opportunity #1306,Portal Imovelweb *
+REC-01307,Opportunity #1307,Whats
+REC-01308,Opportunity #1308,ZAP-Imóveis *
+REC-01309,Opportunity #1309,Google Search - Vendas
+REC-01310,Opportunity #1310,OLX-SC - Vendas
+REC-01311,Opportunity #1311,ZAP IMÓVEIS SC - Locação
+REC-01312,Opportunity #1312,OLX-SC (2026)
+REC-01313,Opportunity #1313,Portal Viva Real - Vendas
+REC-01314,Opportunity #1314,Instagram Stories - Locação
+REC-01315,Opportunity #1315,imovelweb.com.br *
+REC-01316,Opportunity #1316,VivaReal (2025)
+REC-01317,Opportunity #1317,VIVA REAL IMOVEIS (2026)
+REC-01318,Opportunity #1318,IMOVELWEB (2025)
+REC-01319,Opportunity #1319,WhatsApp
+REC-01320,Opportunity #1320,Placa
+REC-01321,Opportunity #1321,Google Ads - Vendas
+REC-01322,Opportunity #1322,Site Orgânico
+REC-01323,Opportunity #1323,olx imoveis (2025)
+REC-01324,Opportunity #1324,Viva Real SC
+REC-01325,Opportunity #1325,WhatsApp Direto
+REC-01326,Opportunity #1326,olx imoveis (2026)
+REC-01327,Opportunity #1327,olx.com.br *
+REC-01328,Opportunity #1328,Site Orgânico
+REC-01329,Opportunity #1329,zapimoveis (2026)
+REC-01330,Opportunity #1330,zap.com.br (2026)
+REC-01331,Opportunity #1331,Face Ads - Vendas
+REC-01332,Opportunity #1332,Website - Floripa
+REC-01333,Opportunity #1333,Viva Real SC - Locação
+REC-01334,Opportunity #1334,Base Fria
+REC-01335,Opportunity #1335,Stand
+REC-01336,Opportunity #1336,Portal Zap Imóveis
+REC-01337,Opportunity #1337,Meta_Leads - Locação
+REC-01338,Opportunity #1338,OLX-SC (2025)
+REC-01339,Opportunity #1339,Plantão
+REC-01340,Opportunity #1340,Meta_Leads
+REC-01341,Opportunity #1341,Lead ZAP - Locação
+REC-01342,Opportunity #1342,Google Search
+REC-01343,Opportunity #1343,Panfleto Centro
+REC-01344,Opportunity #1344,zap.com.br - Floripa
+REC-01345,Opportunity #1345,Acesso Direto Site
+REC-01346,Opportunity #1346,Visita Espontânea
+REC-01347,Opportunity #1347,WhatsApp Direto
+REC-01348,Opportunity #1348,olx imoveis (2026)
+REC-01349,Opportunity #1349,Imovelweb / Comercial
+REC-01350,Opportunity #1350,Portal ZAP - Floripa
+REC-01351,Opportunity #1351,olx imoveis (2026)
+REC-01352,Opportunity #1352,WPP
+REC-01353,Opportunity #1353,Insta *
+REC-01354,Opportunity #1354,Portal ZAP
+REC-01355,Opportunity #1355,imovelweb.com.br - Vendas
+REC-01356,Opportunity #1356,Campanha Facebook
+REC-01357,Opportunity #1357,VIVA REAL IMOVEIS
+REC-01358,Opportunity #1358,Site
+REC-01359,Opportunity #1359,zapimoveis *
+REC-01360,Opportunity #1360,ZAP_IMOVEIS - Floripa
+REC-01361,Opportunity #1361,Facebook *
+REC-01362,Opportunity #1362,Insta *
+REC-01363,Opportunity #1363,Lead OLX - Locação
+REC-01364,Opportunity #1364,Site
+REC-01365,Opportunity #1365,Portal VivaReal - Locação
+REC-01366,Opportunity #1366,Zap Leads / Comercial
+REC-01367,Opportunity #1367,viva real / Comercial
+REC-01368,Opportunity #1368,Lead ZAP - Floripa
+REC-01369,Opportunity #1369,Facebook *
+REC-01370,Opportunity #1370,Google Search (2026)
+REC-01371,Opportunity #1371,Google Busca *
+REC-01372,Opportunity #1372,www.zapimoveis.com.br
+REC-01373,Opportunity #1373,OLX
+REC-01374,Opportunity #1374,Indicação
+REC-01375,Opportunity #1375,Pesquisa Google
+REC-01376,Opportunity #1376,Google Search - Floripa
+REC-01377,Opportunity #1377,ZAP - Locação
+REC-01378,Opportunity #1378,Site Orgânico
+REC-01379,Opportunity #1379,Indicação Cliente
+REC-01380,Opportunity #1380,ZAP / Comercial
+REC-01381,Opportunity #1381,Face Ads (2025)
+REC-01382,Opportunity #1382,LinkedIn Orgânico
+REC-01383,Opportunity #1383,Zap Leads / Comercial
+REC-01384,Opportunity #1384,OLX Imóveis / Comercial
+REC-01385,Opportunity #1385,OLX_BR / Comercial
+REC-01386,Opportunity #1386,Feirão Caixa 2026
+REC-01387,Opportunity #1387,Portal OLX / Comercial
+REC-01388,Opportunity #1388,Campanha Instagram - Vendas
+REC-01389,Opportunity #1389,Campanha Google - Vendas
+REC-01390,Opportunity #1390,Plantao de Vendas
+REC-01391,Opportunity #1391,Panfleto Centro
+REC-01392,Opportunity #1392,Portal ZAP - Floripa
+REC-01393,Opportunity #1393,IG_ADS - Floripa
+REC-01394,Opportunity #1394,Whats
+REC-01395,Opportunity #1395,Indicação Cliente
+REC-01396,Opportunity #1396,Site Institucional
+REC-01397,Opportunity #1397,Campanha Google
+REC-01398,Opportunity #1398,OLX-SC
+REC-01399,Opportunity #1399,zapimoveis *
+REC-01400,Opportunity #1400,Insta Direct
+REC-01401,Opportunity #1401,Relacionamento
+REC-01402,Opportunity #1402,OLX-SC
+REC-01403,Opportunity #1403,Campanha Instagram - Vendas
+REC-01404,Opportunity #1404,ZAP IMÓVEIS SC - Locação
+REC-01405,Opportunity #1405,OLX Imóveis - Floripa
+REC-01406,Opportunity #1406,Portal VivaReal - Locação
+REC-01407,Opportunity #1407,Campanha Instagram
+REC-01408,Opportunity #1408,Insta Direct
+REC-01409,Opportunity #1409,GOOGLE_CPC
+REC-01410,Opportunity #1410,Meta Ads - Vendas
+REC-01411,Opportunity #1411,Portal Viva Real - Vendas
+REC-01412,Opportunity #1412,WPP
+REC-01413,Opportunity #1413,VIVAREAL_LEADS (2025)
+REC-01414,Opportunity #1414,Google_Leads (2025)
+REC-01415,Opportunity #1415,Lead OLX - Locação
+REC-01416,Opportunity #1416,Campanha Instagram (2026)
+REC-01417,Opportunity #1417,Imovelweb / Comercial
+REC-01418,Opportunity #1418,Contato WhatsApp
+REC-01419,Opportunity #1419,Portal OLX
+REC-01420,Opportunity #1420,Google Adwords (2025)
+REC-01421,Opportunity #1421,Insta Direct
+REC-01422,Opportunity #1422,Indicação
+REC-01423,Opportunity #1423,Google_Leads
+REC-01424,Opportunity #1424,Rádio CBN
+REC-01425,Opportunity #1425,Facebook Lead Ads
+REC-01426,Opportunity #1426,Carteira
+REC-01427,Opportunity #1427,ZAP_IMOVEIS
+REC-01428,Opportunity #1428,Meta Ads (2025)
+REC-01429,Opportunity #1429,Portal Imovelweb / Comercial
+REC-01430,Opportunity #1430,Imóvel Web
+REC-01431,Opportunity #1431,WPP
+REC-01432,Opportunity #1432,ZAP (Portal)
+REC-01433,Opportunity #1433,VivaReal
+REC-01434,Opportunity #1434,OLX Imóveis / Comercial
+REC-01435,Opportunity #1435,Wpp Loja
+REC-01436,Opportunity #1436,Insta - Vendas
+REC-01437,Opportunity #1437,Imóvel Web
+REC-01438,Opportunity #1438,Imóvel Web - Locação
+REC-01439,Opportunity #1439,ZAP - Vendas
+REC-01440,Opportunity #1440,zapimoveis (2026)
+REC-01441,Opportunity #1441,Facebook *
+REC-01442,Opportunity #1442,OLX_BR
+REC-01443,Opportunity #1443,Google_Leads (2026)
+REC-01444,Opportunity #1444,ZAP_IMOVEIS
+REC-01445,Opportunity #1445,Portal Imovelweb - Floripa
+REC-01446,Opportunity #1446,Contato WhatsApp
+REC-01447,Opportunity #1447,IMOVELWEB *
+REC-01448,Opportunity #1448,Google_Leads - Locação
+REC-01449,Opportunity #1449,ZAP *
+REC-01450,Opportunity #1450,Visita Espontânea
+REC-01451,Opportunity #1451,Campanha Instagram
+REC-01452,Opportunity #1452,VivaReal
+REC-01453,Opportunity #1453,Site Institucional
+REC-01454,Opportunity #1454,Google - Floripa
+REC-01455,Opportunity #1455,Google_Leads - Locação
+REC-01456,Opportunity #1456,Lead OLX
+REC-01457,Opportunity #1457,IG_ADS *
+REC-01458,Opportunity #1458,VIVAREAL_LEADS
+REC-01459,Opportunity #1459,ZAP (Portal) - Locação
+REC-01460,Opportunity #1460,Facebook *
+REC-01461,Opportunity #1461,vivareal.com.br
+REC-01462,Opportunity #1462,olx.com.br - Locação
+REC-01463,Opportunity #1463,Campanha Facebook - Locação
+REC-01464,Opportunity #1464,Campanha Instagram *
+REC-01465,Opportunity #1465,VivaReal
+REC-01466,Opportunity #1466,Instagram
+REC-01467,Opportunity #1467,Instagram
+REC-01468,Opportunity #1468,Campanha Google *
+REC-01469,Opportunity #1469,www.zapimoveis.com.br *
+REC-01470,Opportunity #1470,Carteira
+REC-01471,Opportunity #1471,VIVA REAL IMOVEIS
+REC-01472,Opportunity #1472,Website
+REC-01473,Opportunity #1473,OLX-SC
+REC-01474,Opportunity #1474,Insta *
+REC-01475,Opportunity #1475,OLX Imóveis - Floripa
+REC-01476,Opportunity #1476,Site Institucional - Locação
+REC-01477,Opportunity #1477,Google (2026)
+REC-01478,Opportunity #1478,Imovelweb / Comercial
+REC-01479,Opportunity #1479,Google Busca *
+REC-01480,Opportunity #1480,viva real (2025)
+REC-01481,Opportunity #1481,Google Adwords
+REC-01482,Opportunity #1482,OLX-SC (2026)
+REC-01483,Opportunity #1483,Meta_Leads (2025)
+REC-01484,Opportunity #1484,Base Fria
+REC-01485,Opportunity #1485,olx.com.br *
+REC-01486,Opportunity #1486,Lead ZAP *
+REC-01487,Opportunity #1487,Portal VivaReal / Comercial
+REC-01488,Opportunity #1488,Indicacao
+REC-01489,Opportunity #1489,Google - Floripa
+REC-01490,Opportunity #1490,Google_Leads (2025)
+REC-01491,Opportunity #1491,AdWords (2025)
+REC-01492,Opportunity #1492,Indicação Cliente
+REC-01493,Opportunity #1493,Face Ads - Vendas
+REC-01494,Opportunity #1494,viva real (2025)
+REC-01495,Opportunity #1495,Portal Viva Real
+REC-01496,Opportunity #1496,Website - Floripa
+REC-01497,Opportunity #1497,Meta Ads - Vendas
+REC-01498,Opportunity #1498,Portal OLX
+REC-01499,Opportunity #1499,OLX Imóveis - Floripa
+REC-01500,Opportunity #1500,AdWords
+REC-01501,Opportunity #1501,zapimoveis - Vendas
+REC-01502,Opportunity #1502,Google Search
+REC-01503,Opportunity #1503,Organico Site
+REC-01504,Opportunity #1504,ZAP / Comercial
+REC-01505,Opportunity #1505,Portal VivaReal
+REC-01506,Opportunity #1506,Face Ads
+REC-01507,Opportunity #1507,Site
+REC-01508,Opportunity #1508,Instagram Stories
+REC-01509,Opportunity #1509,OLX Imóveis / Comercial
+REC-01510,Opportunity #1510,Lead VivaReal
+REC-01511,Opportunity #1511,Face Ads
+REC-01512,Opportunity #1512,ZAP
+REC-01513,Opportunity #1513,ZAP_IMOVEIS - Floripa
+REC-01514,Opportunity #1514,olx.com.br *
+REC-01515,Opportunity #1515,Portal VivaReal - Locação
+REC-01516,Opportunity #1516,Imovelweb / Comercial
+REC-01517,Opportunity #1517,IMOVELWEB *
+REC-01518,Opportunity #1518,Wpp Loja
+REC-01519,Opportunity #1519,zapimoveis
+REC-01520,Opportunity #1520,Campanha Google
+REC-01521,Opportunity #1521,Zap Direto Comercial
+REC-01522,Opportunity #1522,Meta_Leads *
+REC-01523,Opportunity #1523,Contato WhatsApp
+REC-01524,Opportunity #1524,Portal ZAP - Floripa
+REC-01525,Opportunity #1525,Google - Floripa
+REC-01526,Opportunity #1526,IG_ADS - Floripa
+REC-01527,Opportunity #1527,vivareal.com.br
+REC-01528,Opportunity #1528,Campanha Instagram *
+REC-01529,Opportunity #1529,Campanha Google
+REC-01530,Opportunity #1530,Portal Viva Real - Locação
+REC-01531,Opportunity #1531,Organico Site
+REC-01532,Opportunity #1532,Google Busca (2025)
+REC-01533,Opportunity #1533,Google Busca *
+REC-01534,Opportunity #1534,zapimoveis - Vendas
+REC-01535,Opportunity #1535,Google_Leads (2025)
+REC-01536,Opportunity #1536,ZAP / Comercial
+REC-01537,Opportunity #1537,GOOGLE_CPC (2026)
+REC-01538,Opportunity #1538,Face
+REC-01539,Opportunity #1539,Portal OLX / Comercial
+REC-01540,Opportunity #1540,Lead OLX
+REC-01541,Opportunity #1541,Imovelweb (2025)
+REC-01542,Opportunity #1542,Google Adwords
+REC-01543,Opportunity #1543,viva real / Comercial
+REC-01544,Opportunity #1544,Instagram
+REC-01545,Opportunity #1545,Lead ZAP *
+REC-01546,Opportunity #1546,WhatsApp
+REC-01547,Opportunity #1547,VivaReal (2025)
+REC-01548,Opportunity #1548,Imovel Web SC
+REC-01549,Opportunity #1549,vivareal.com.br
+REC-01550,Opportunity #1550,Portal Viva Real
+REC-01551,Opportunity #1551,FB_ADS
+REC-01552,Opportunity #1552,Google Busca *
+REC-01553,Opportunity #1553,Indicação Cliente
+REC-01554,Opportunity #1554,Imovelweb / Comercial
+REC-01555,Opportunity #1555,Google Adwords - Floripa
+REC-01556,Opportunity #1556,VivaReal (2025)
+REC-01557,Opportunity #1557,Face Ads - Vendas
+REC-01558,Opportunity #1558,OLX-SC - Vendas
+REC-01559,Opportunity #1559,Zap Direto Comercial
+REC-01560,Opportunity #1560,ZAP *
+REC-01561,Opportunity #1561,Imovelweb
+REC-01562,Opportunity #1562,Instagram Stories - Locação
+REC-01563,Opportunity #1563,Portal VivaReal - Locação
+REC-01564,Opportunity #1564,Carteira
+REC-01565,Opportunity #1565,Portal ZAP - Floripa
+REC-01566,Opportunity #1566,Google Search - Floripa
+REC-01567,Opportunity #1567,Whats
+REC-01568,Opportunity #1568,zapimoveis - Floripa
+REC-01569,Opportunity #1569,VIVA REAL IMOVEIS - Locação
+REC-01570,Opportunity #1570,Meta_Leads - Locação
+REC-01571,Opportunity #1571,ZAP *
+REC-01572,Opportunity #1572,Portal VivaReal
+REC-01573,Opportunity #1573,IMOVELWEB / Comercial
+REC-01574,Opportunity #1574,Lead ZAP
+REC-01575,Opportunity #1575,Portal Zap Imóveis / Comercial
+REC-01576,Opportunity #1576,Google Adwords - Locação
+REC-01577,Opportunity #1577,Google Search (2025)
+REC-01578,Opportunity #1578,Placa
+REC-01579,Opportunity #1579,Google Search - Locação
+REC-01580,Opportunity #1580,Site Institucional
+REC-01581,Opportunity #1581,ZAP-Imóveis
+REC-01582,Opportunity #1582,OLX
+REC-01583,Opportunity #1583,Google_Leads
+REC-01584,Opportunity #1584,VivaReal *
+REC-01585,Opportunity #1585,Imovelweb *
+REC-01586,Opportunity #1586,Google - Floripa
+REC-01587,Opportunity #1587,olx.com.br - Locação
+REC-01588,Opportunity #1588,Google_Leads (2025)
+REC-01589,Opportunity #1589,Zap Leads
+REC-01590,Opportunity #1590,OLX Imóveis - Floripa
+REC-01591,Opportunity #1591,VivaReal *
+REC-01592,Opportunity #1592,IG_ADS *
+REC-01593,Opportunity #1593,WhatsApp
+REC-01594,Opportunity #1594,olx.com.br - Locação
+REC-01595,Opportunity #1595,Lead ZAP
+REC-01596,Opportunity #1596,OLX Imóveis - Floripa
+REC-01597,Opportunity #1597,Portal ZAP - Locação
+REC-01598,Opportunity #1598,Instagram Stories
+REC-01599,Opportunity #1599,IMOVELWEB *
+REC-01600,Opportunity #1600,imovelweb.com.br - Vendas
+REC-01601,Opportunity #1601,Portal Imovelweb *
+REC-01602,Opportunity #1602,Portal VivaReal / Comercial
+REC-01603,Opportunity #1603,zapimoveis / Comercial
+REC-01604,Opportunity #1604,WhatsApp Direto
+REC-01605,Opportunity #1605,Meta_Leads
+REC-01606,Opportunity #1606,Website - Vendas
+REC-01607,Opportunity #1607,imovelweb.com.br *
+REC-01608,Opportunity #1608,Campanha Google - Locação
+REC-01609,Opportunity #1609,ZAP-Imóveis / Comercial
+REC-01610,Opportunity #1610,Facebook *
+REC-01611,Opportunity #1611,OLX
+REC-01612,Opportunity #1612,IMOVELWEB *
+REC-01613,Opportunity #1613,Evento Construtora
+REC-01614,Opportunity #1614,ZAP_IMOVEIS - Floripa
+REC-01615,Opportunity #1615,Placa no Imóvel
+REC-01616,Opportunity #1616,Placa
+REC-01617,Opportunity #1617,Viva Real SC - Locação
+REC-01618,Opportunity #1618,OLX_BR
+REC-01619,Opportunity #1619,Site (2025)
+REC-01620,Opportunity #1620,Insta
+REC-01621,Opportunity #1621,Plantao de Vendas
+REC-01622,Opportunity #1622,olx.com.br (2025)
+REC-01623,Opportunity #1623,ZAP - Locação
+REC-01624,Opportunity #1624,Meta_Leads - Locação
+REC-01625,Opportunity #1625,Zap Direto Comercial
+REC-01626,Opportunity #1626,ZAP / Comercial
+REC-01627,Opportunity #1627,ZAP (Portal) - Locação
+REC-01628,Opportunity #1628,ZAP-Imóveis / Comercial
+REC-01629,Opportunity #1629,Lead OLX - Locação
+REC-01630,Opportunity #1630,Campanha Google - Vendas
+REC-01631,Opportunity #1631,ZAP IMÓVEIS SC
+REC-01632,Opportunity #1632,IG_ADS - Floripa
+REC-01633,Opportunity #1633,Viva Real SC
+REC-01634,Opportunity #1634,Relacionamento
+REC-01635,Opportunity #1635,Site Institucional
+REC-01636,Opportunity #1636,Placa
+REC-01637,Opportunity #1637,Lead OLX
+REC-01638,Opportunity #1638,FB_ADS - Floripa
+REC-01639,Opportunity #1639,Google Search - Floripa
+REC-01640,Opportunity #1640,VIVA REAL IMOVEIS - Vendas
+REC-01641,Opportunity #1641,zap.com.br - Vendas
+REC-01642,Opportunity #1642,VivaReal (2025)
+REC-01643,Opportunity #1643,ZAP
+REC-01644,Opportunity #1644,Portal VivaReal - Vendas
+REC-01645,Opportunity #1645,ZAP - Vendas
+REC-01646,Opportunity #1646,VIVA REAL IMOVEIS - Locação
+REC-01647,Opportunity #1647,zap.com.br (2026)
+REC-01648,Opportunity #1648,olx.com.br (2025)
+REC-01649,Opportunity #1649,VivaReal
+REC-01650,Opportunity #1650,Campanha Facebook
+REC-01651,Opportunity #1651,imovelweb.com.br - Vendas
+REC-01652,Opportunity #1652,Rádio CBN
+REC-01653,Opportunity #1653,Portal VivaReal *
+REC-01654,Opportunity #1654,Portal ZAP - Locação
+REC-01655,Opportunity #1655,olx imoveis / Comercial
+REC-01656,Opportunity #1656,zapimoveis - Vendas
+REC-01657,Opportunity #1657,Portal VivaReal / Comercial
+REC-01658,Opportunity #1658,Lead OLX - Locação
+REC-01659,Opportunity #1659,VivaReal
+REC-01660,Opportunity #1660,Google Ads
+REC-01661,Opportunity #1661,WhatsApp
+REC-01662,Opportunity #1662,Campanha Google - Vendas
+REC-01663,Opportunity #1663,IMOVELWEB
+REC-01664,Opportunity #1664,Imovelweb - Locação
+REC-01665,Opportunity #1665,Zap Direto Comercial
+REC-01666,Opportunity #1666,ZAP *
+REC-01667,Opportunity #1667,olx imoveis (2026)
+REC-01668,Opportunity #1668,Insta - Vendas
+REC-01669,Opportunity #1669,Lead ZAP - Locação
+REC-01670,Opportunity #1670,Imovelweb
+REC-01671,Opportunity #1671,Portal Zap Imóveis
+REC-01672,Opportunity #1672,Campanha Facebook - Locação
+REC-01673,Opportunity #1673,Google (2026)
+REC-01674,Opportunity #1674,zap.com.br - Floripa
+REC-01675,Opportunity #1675,Site
+REC-01676,Opportunity #1676,Meta Ads (2025)
+REC-01677,Opportunity #1677,Face Ads
+REC-01678,Opportunity #1678,Indicação Corretor
+REC-01679,Opportunity #1679,OLX Imóveis / Comercial
+REC-01680,Opportunity #1680,ZAP_IMOVEIS
+REC-01681,Opportunity #1681,OLX Imóveis / Comercial
+REC-01682,Opportunity #1682,ZAP_IMOVEIS - Floripa
+REC-01683,Opportunity #1683,OLX
+REC-01684,Opportunity #1684,Google Adwords
+REC-01685,Opportunity #1685,ZAP IMÓVEIS SC - Vendas
+REC-01686,Opportunity #1686,OLX - Floripa
+REC-01687,Opportunity #1687,Lead OLX
+REC-01688,Opportunity #1688,zap.com.br (2026)
+REC-01689,Opportunity #1689,OLX-SC
+REC-01690,Opportunity #1690,viva real / Comercial
+REC-01691,Opportunity #1691,Google Adwords (2025)
+REC-01692,Opportunity #1692,Meta Ads
+REC-01693,Opportunity #1693,olx imoveis / Comercial
+REC-01694,Opportunity #1694,Site Orgânico *
+REC-01695,Opportunity #1695,Wpp Loja
+REC-01696,Opportunity #1696,Facebook - Floripa
+REC-01697,Opportunity #1697,Meta_Leads *
+REC-01698,Opportunity #1698,Whats
+REC-01699,Opportunity #1699,Site Institucional - Locação
+REC-01700,Opportunity #1700,Google Adwords (2025)
+REC-01701,Opportunity #1701,Portal Viva Real - Vendas
+REC-01702,Opportunity #1702,IMOVELWEB *
+REC-01703,Opportunity #1703,Site Orgânico
+REC-01704,Opportunity #1704,IG_ADS - Floripa
+REC-01705,Opportunity #1705,OLX Imóveis / Comercial
+REC-01706,Opportunity #1706,Facebook
+REC-01707,Opportunity #1707,viva real - Floripa
+REC-01708,Opportunity #1708,Campanha Facebook
+REC-01709,Opportunity #1709,OLX-SC - Vendas
+REC-01710,Opportunity #1710,IMOVELWEB / Comercial
+REC-01711,Opportunity #1711,Facebook - Floripa
+REC-01712,Opportunity #1712,Google Adwords - Floripa
+REC-01713,Opportunity #1713,olx imoveis (2026)
+REC-01714,Opportunity #1714,Portal Imovelweb
+REC-01715,Opportunity #1715,VIVA REAL IMOVEIS - Vendas
+REC-01716,Opportunity #1716,Viva-Real
+REC-01717,Opportunity #1717,WPP
+REC-01718,Opportunity #1718,FB_ADS - Floripa
+REC-01719,Opportunity #1719,Google Busca *
+REC-01720,Opportunity #1720,Google Ads - Vendas
+REC-01721,Opportunity #1721,Site Institucional - Locação
+REC-01722,Opportunity #1722,Visita Espontânea
+REC-01723,Opportunity #1723,Google Busca (2025)
+REC-01724,Opportunity #1724,Lead OLX *
+REC-01725,Opportunity #1725,WhatsApp
+REC-01726,Opportunity #1726,IG_ADS *
+REC-01727,Opportunity #1727,ZAP
+REC-01728,Opportunity #1728,Contato WhatsApp
+REC-01729,Opportunity #1729,VIVAREAL_LEADS (2025)
+REC-01730,Opportunity #1730,Indicacao
+REC-01731,Opportunity #1731,Imovelweb *
+REC-01732,Opportunity #1732,Google_Leads (2025)
+REC-01733,Opportunity #1733,Face Ads (2025)
+REC-01734,Opportunity #1734,Portal VivaReal - Vendas
+REC-01735,Opportunity #1735,Facebook *
+REC-01736,Opportunity #1736,VIVA REAL IMOVEIS - Vendas
+REC-01737,Opportunity #1737,Instagram
+REC-01738,Opportunity #1738,Google Search (2026)
+REC-01739,Opportunity #1739,ZAP IMÓVEIS SC - Locação
+REC-01740,Opportunity #1740,Portal Viva Real - Vendas
+REC-01741,Opportunity #1741,Feirão Caixa 2026
+REC-01742,Opportunity #1742,Placa no Imóvel
+REC-01743,Opportunity #1743,OLX Imóveis / Comercial
+REC-01744,Opportunity #1744,OLX Imóveis - Floripa
+REC-01745,Opportunity #1745,Imovelweb (2025)
+REC-01746,Opportunity #1746,CRM Antigo Import
+REC-01747,Opportunity #1747,IG_ADS - Floripa
+REC-01748,Opportunity #1748,Placa
+REC-01749,Opportunity #1749,ZAP - Vendas
+REC-01750,Opportunity #1750,Campanha Facebook
+REC-01751,Opportunity #1751,Insta - Vendas
+REC-01752,Opportunity #1752,Site
+REC-01753,Opportunity #1753,Portal Imovelweb - Floripa
+REC-01754,Opportunity #1754,viva real - Floripa
+REC-01755,Opportunity #1755,Campanha Google
+REC-01756,Opportunity #1756,Site (2025)
+REC-01757,Opportunity #1757,OLX-SC (2026)
+REC-01758,Opportunity #1758,olx.com.br (2025)
